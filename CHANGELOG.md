@@ -6,6 +6,13 @@ All notable changes to this device tree are documented here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+* `extract-files.sh` no longer defaults to a machine-specific firmware path; the image
+  directory is now a required argument with a usage message.
+* `tools/extract_blobs.py`: the unpack cache defaults to `$TMPDIR/extract-blobs-cache`
+  instead of a hard-coded path, so a first run works on any host.
+
 ### Added
 
 * `generated/`: reference copies of the build fragments produced by the extractor

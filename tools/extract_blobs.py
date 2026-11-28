@@ -23,6 +23,7 @@ import shutil
 import struct
 import subprocess
 import sys
+import tempfile
 from collections import defaultdict
 
 EXCLUDE_TOP = {"app", "priv-app", "overlay", "apex"}
@@ -150,7 +151,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--images-dir", required=True)
     ap.add_argument("--out", required=True)
-    ap.add_argument("--cache", default="/root/work/raw")
+    ap.add_argument("--cache", default=None,
+                    help="unpack cache directory (default: $TMPDIR/extract-blobs-cache)")
     ap.add_argument("--codename", default="ossi")
     ap.add_argument("--device-name", default="PLM110")
     ap.add_argument("--partitions", nargs="+", default=["vendor", "odm", "vendor_dlkm", "odm_dlkm"])
@@ -158,6 +160,8 @@ def main():
     ap.add_argument("--refresh", action="store_true")
     ap.add_argument("--skip-copy", action="store_true")
     a = ap.parse_args()
+    if not a.cache:
+        a.cache = os.path.join(tempfile.gettempdir(), "extract-blobs-cache")
 
     out = os.path.abspath(a.out)
     prop = os.path.join(out, "proprietary")
@@ -354,7 +358,11 @@ def main():
 # 从本地固件镜像重新提取全部 blob（无需 root，fsck.erofs 直接解 EROFS）
 set -e
 HERE="$(cd "$(dirname "$0")" && pwd)"
-IMAGES="${{1:-/storage/emulated/0/Documents/advanced/Image}}"
+if [ $# -lt 1 ]; then
+    echo "usage: $0 <directory containing vendor.img odm.img vendor_dlkm.img odm_dlkm.img>" >&2
+    exit 1
+fi
+IMAGES="$1"
 python3 "$HERE/tools/extract_blobs.py" --images-dir "$IMAGES" --out "$HERE" \\
     --codename {a.codename} --device-name {a.device_name} --refresh
 """)
