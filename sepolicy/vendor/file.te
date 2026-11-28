@@ -1,0 +1,8 @@
+# SPDX-License-Identifier: Apache-2.0
+# 先全给一个 domain，bring-up 期间 permissive，跑通后逐个拆分
+type hal_ossi_default, domain;
+type hal_ossi_default_exec, exec_type, vendor_file_type, file_type;
+type hal_ossi_default_hwservice, hwservice_manager_type;
+type hal_ossi_default_service, service_manager_type;
+
+init_daemon_domain(hal_ossi_default)

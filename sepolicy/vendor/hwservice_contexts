@@ -1,0 +1,3 @@
+# SPDX-License-Identifier: Apache-2.0
+# 用 vendor/etc/vintf/manifest*.xml 里的 HAL 名逐个补，格式：
+# vendor.mediatek.hardware.pq_aidl::IPq   u:object_r:hal_ossi_default_hwservice:s0

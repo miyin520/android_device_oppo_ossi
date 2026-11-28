@@ -1,0 +1,928 @@
+# partition/path -> target（构建时需在镜像里还原成符号链接）
+odm/etc/vintf/manifest_dsds.xml -> telephony_manifest_dsds.xml
+odm/etc/vintf/manifest_ss.xml -> telephony_manifest_ssss.xml
+odm/lib64/knightmfront_mipi_raw_IdxMgr.so -> //odm/lib64/mt6899/knightmfront_mipi_raw_IdxMgr.so
+odm/lib64/knightmfront_mipi_raw_tuning.so -> //odm/lib64/mt6899/knightmfront_mipi_raw_tuning.so
+odm/lib64/knightmmain_mipi_raw_IdxMgr.so -> //odm/lib64/mt6899/knightmmain_mipi_raw_IdxMgr.so
+odm/lib64/knightmmain_mipi_raw_tuning.so -> //odm/lib64/mt6899/knightmmain_mipi_raw_tuning.so
+odm/lib64/knightmmono_mipi_raw_IdxMgr.so -> //odm/lib64/mt6899/knightmmono_mipi_raw_IdxMgr.so
+odm/lib64/knightmmono_mipi_raw_tuning.so -> //odm/lib64/mt6899/knightmmono_mipi_raw_tuning.so
+odm/lib64/libocam_hal_aon.so -> //odm/lib64/mt6899/libocam_hal_aon.so
+odm/lib64/libocam_main_hal.so -> //odm/lib64/mt6899/libocam_main_hal.so
+vendor/bin/[ -> toybox_vendor
+vendor/bin/acpi -> toybox_vendor
+vendor/bin/base64 -> toybox_vendor
+vendor/bin/basename -> toybox_vendor
+vendor/bin/blkdiscard -> toybox_vendor
+vendor/bin/blockdev -> toybox_vendor
+vendor/bin/brctl -> toybox_vendor
+vendor/bin/cal -> toybox_vendor
+vendor/bin/camsys_dump_tool -> mt6899/camsys_dump_tool
+vendor/bin/cat -> toybox_vendor
+vendor/bin/chattr -> toybox_vendor
+vendor/bin/chcon -> toybox_vendor
+vendor/bin/chgrp -> toybox_vendor
+vendor/bin/chmod -> toybox_vendor
+vendor/bin/chown -> toybox_vendor
+vendor/bin/chroot -> toybox_vendor
+vendor/bin/chrt -> toybox_vendor
+vendor/bin/cksum -> toybox_vendor
+vendor/bin/clear -> toybox_vendor
+vendor/bin/cmp -> toybox_vendor
+vendor/bin/comm -> toybox_vendor
+vendor/bin/cp -> toybox_vendor
+vendor/bin/cpio -> toybox_vendor
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/ParameterDB.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/mt6899/ParameterDB.db
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/ae/ParameterDB_ae.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/ae/mt6899/ParameterDB_ae.db
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/af/ParameterDB_af.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/af/mt6899/ParameterDB_af.db
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/awb/ParameterDB_awb.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/awb/mt6899/ParameterDB_awb.db
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/awbsync/ParameterDB_awbsync.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/awbsync/mt6899/ParameterDB_awbsync.db
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/feature/ParameterDB_feature.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/feature/mt6899/ParameterDB_feature.db
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/flash/ParameterDB_flash.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/flash/mt6899/ParameterDB_flash.db
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/flashcali/ParameterDB_flashcali.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/flashcali/mt6899/ParameterDB_flashcali.db
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/flicker/ParameterDB_flicker.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/flicker/mt6899/ParameterDB_flicker.db
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/pd/ParameterDB_pd.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/pd/mt6899/ParameterDB_pd.db
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/pipeline/ParameterDB_pipeline.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/pipeline/mt6899/ParameterDB_pipeline.db
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/sw_top_control_data.db -> mt6899/sw_top_control_data.db
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tone/ParameterDB_tone.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tone/mt6899/ParameterDB_tone.db
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/top_control_data.db -> mt6899/top_control_data.db
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/ISP_info.db -> mt6899/ISP_info.db
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzafront_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzafront_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzafront_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzafront_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzamain_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzamain_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzamain_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzamain_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzauwide_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzauwide_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzauwide_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzauwide_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzbfront2_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzbfront2_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzbfront2_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzbfront2_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzbfront_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzbfront_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzbfront_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzbfront_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzbmain_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzbmain_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzbmain_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzbmain_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzbuwide_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzbuwide_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzbuwide_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/brzbuwide_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/default_sensor/ISP_mapping.db -> mt6899/ISP_mapping.db
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/default_sensor/ISP_param.db -> mt6899/ISP_param.db
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/gc02m0_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/gc02m0_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/gc02m0_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/gc02m0_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx319_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx319_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx319_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx319_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx350_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx350_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx350_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx350_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx386_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx386_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx386_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx386_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx398_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx398_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx398_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx398_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx481_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx481_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx481_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx481_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx499_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx499_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx499_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx499_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx519_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx519_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx519_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx519_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx576_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx576_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx576_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx576_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx586_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx586_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx586_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/imx586_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/knightmfront_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/knightmfront_mipi_raw/mt6899/ISP_mapping.db
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/knightmfront_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/knightmfront_mipi_raw/mt6899/ISP_param.db
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/knightmmain_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/knightmmain_mipi_raw/mt6899/ISP_mapping.db
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/knightmmain_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/knightmmain_mipi_raw/mt6899/ISP_param.db
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/knightmmono_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/knightmmono_mipi_raw/mt6899/ISP_mapping.db
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/knightmmono_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/knightmmono_mipi_raw/mt6899/ISP_param.db
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/ov05a20_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/ov05a20_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/ov05a20_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/ov05a20_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/s5k2l7_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/s5k2l7_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/s5k2l7_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/s5k2l7_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/s5k2t7sp_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/s5k2t7sp_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/s5k2t7sp_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/s5k2t7sp_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/s5k3m5sx_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/s5k3m5sx_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/s5k3m5sx_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/s5k3m5sx_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/s5kjd1_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/s5kjd1_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/s5kjd1_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/s5kjd1_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc1front_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc1front_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc1front_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc1front_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc1main2_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc1main2_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc1main2_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc1main2_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc1main_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc1main_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc1main_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc1main_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc1tele_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc1tele_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc1tele_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc1tele_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc1wide_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc1wide_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc1wide_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc1wide_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc2front_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc2front_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc2front_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc2front_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc2main2_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc2main2_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc2main2_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc2main2_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc2main_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc2main_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc2main_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc2main_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc2tele_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc2tele_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc2tele_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc2tele_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc2wide_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc2wide_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc2wide_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopassc2wide_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss1front_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss1front_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss1front_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss1front_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss1main2_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss1main2_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss1main2_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss1main2_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss1main_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss1main_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss1main_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss1main_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss1tele_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss1tele_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss1tele_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss1tele_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss1wide_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss1wide_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss1wide_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss1wide_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss2front_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss2front_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss2front_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss2front_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss2main2_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss2main2_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss2main2_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss2main2_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss2main_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss2main_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss2main_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss2main_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss2tele_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss2tele_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss2tele_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss2tele_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss2wide_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss2wide_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss2wide_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/whoopasss2wide_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuquec1front_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuquec1front_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuquec1front_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuquec1front_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuquec1main_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuquec1main_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuquec1main_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuquec1main_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuquec1tele_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuquec1tele_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuquec1tele_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuquec1tele_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuquec1wide_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuquec1wide_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuquec1wide_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuquec1wide_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuques1front_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuques1front_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuques1front_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuques1front_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuques1main_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuques1main_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuques1main_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuques1main_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuques1tele_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuques1tele_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuques1tele_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuques1tele_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuques1wide_mipi_raw/ISP_mapping.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuques1wide_mipi_raw/mt6899/ISP_mapping.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuques1wide_mipi_raw/ISP_param.db -> /odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB/zhuques1wide_mipi_raw/mt6899/ISP_param.db   [broken]
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB_aov/ISP_info.db -> mt6899/ISP_info.db
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB_aov/default_sensor/ISP_mapping.db -> mt6899/ISP_mapping.db
+vendor/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB_aov/default_sensor/ISP_param.db -> mt6899/ISP_param.db
+vendor/bin/cut -> toybox_vendor
+vendor/bin/date -> toybox_vendor
+vendor/bin/dd -> toybox_vendor
+vendor/bin/devmem -> toybox_vendor
+vendor/bin/df -> toybox_vendor
+vendor/bin/diff -> toybox_vendor
+vendor/bin/dirname -> toybox_vendor
+vendor/bin/dmesg -> toybox_vendor
+vendor/bin/dos2unix -> toybox_vendor
+vendor/bin/du -> toybox_vendor
+vendor/bin/echo -> toybox_vendor
+vendor/bin/egrep -> toybox_vendor
+vendor/bin/env -> toybox_vendor
+vendor/bin/expand -> toybox_vendor
+vendor/bin/expr -> toybox_vendor
+vendor/bin/fallocate -> toybox_vendor
+vendor/bin/false -> toybox_vendor
+vendor/bin/fgrep -> toybox_vendor
+vendor/bin/file -> toybox_vendor
+vendor/bin/find -> toybox_vendor
+vendor/bin/flock -> toybox_vendor
+vendor/bin/fmt -> toybox_vendor
+vendor/bin/free -> toybox_vendor
+vendor/bin/fsync -> toybox_vendor
+vendor/bin/getconf -> toybox_vendor
+vendor/bin/getenforce -> toybox_vendor
+vendor/bin/getevent -> toolbox
+vendor/bin/getfattr -> toybox_vendor
+vendor/bin/getopt -> toybox_vendor
+vendor/bin/getprop -> toolbox
+vendor/bin/gpiodetect -> toybox_vendor
+vendor/bin/gpiofind -> toybox_vendor
+vendor/bin/gpioget -> toybox_vendor
+vendor/bin/gpioinfo -> toybox_vendor
+vendor/bin/gpioset -> toybox_vendor
+vendor/bin/grep -> toybox_vendor
+vendor/bin/groups -> toybox_vendor
+vendor/bin/gunzip -> toybox_vendor
+vendor/bin/gzip -> toybox_vendor
+vendor/bin/head -> toybox_vendor
+vendor/bin/hostname -> toybox_vendor
+vendor/bin/hw/android.hardware.graphics.allocator-V2-service-mediatek -> /vendor/bin/hw/mt6899/android.hardware.graphics.allocator-V2-service-mediatek.mt6899
+vendor/bin/hw/android.hardware.graphics.allocator-V2-service-mediatek.mt6899 -> mt6899/android.hardware.graphics.allocator-V2-service-mediatek.mt6899
+vendor/bin/hw/arm.mali.platform-service.mediatek -> /vendor/bin/hw/mt6899/arm.mali.platform-service.mediatek.mt6899
+vendor/bin/hw/arm.mali.platform-service.mediatek.mt6899 -> mt6899/arm.mali.platform-service.mediatek.mt6899
+vendor/bin/hw/camerahalserver -> mt6899/camerahalserver
+vendor/bin/hwclock -> toybox_vendor
+vendor/bin/i2cdetect -> toybox_vendor
+vendor/bin/i2cdump -> toybox_vendor
+vendor/bin/i2cget -> toybox_vendor
+vendor/bin/i2cset -> toybox_vendor
+vendor/bin/i2ctransfer -> toybox_vendor
+vendor/bin/iconv -> toybox_vendor
+vendor/bin/id -> toybox_vendor
+vendor/bin/ifconfig -> toybox_vendor
+vendor/bin/inotifyd -> toybox_vendor
+vendor/bin/insmod -> toybox_vendor
+vendor/bin/install -> toybox_vendor
+vendor/bin/ionice -> toybox_vendor
+vendor/bin/iorenice -> toybox_vendor
+vendor/bin/jpegtool -> mt6899/jpegtool
+vendor/bin/kill -> toybox_vendor
+vendor/bin/killall -> toybox_vendor
+vendor/bin/ln -> toybox_vendor
+vendor/bin/load_policy -> toybox_vendor
+vendor/bin/log -> toybox_vendor
+vendor/bin/logger -> toybox_vendor
+vendor/bin/logname -> toybox_vendor
+vendor/bin/losetup -> toybox_vendor
+vendor/bin/ls -> toybox_vendor
+vendor/bin/lsattr -> toybox_vendor
+vendor/bin/lsmod -> toybox_vendor
+vendor/bin/lsof -> toybox_vendor
+vendor/bin/lspci -> toybox_vendor
+vendor/bin/lsusb -> toybox_vendor
+vendor/bin/md5sum -> toybox_vendor
+vendor/bin/memeater -> toybox_vendor
+vendor/bin/microcom -> toybox_vendor
+vendor/bin/mkdir -> toybox_vendor
+vendor/bin/mkfifo -> toybox_vendor
+vendor/bin/mknod -> toybox_vendor
+vendor/bin/mkswap -> toybox_vendor
+vendor/bin/mktemp -> toybox_vendor
+vendor/bin/modinfo -> toybox_vendor
+vendor/bin/modprobe -> toolbox
+vendor/bin/more -> toybox_vendor
+vendor/bin/mount -> toybox_vendor
+vendor/bin/mountpoint -> toybox_vendor
+vendor/bin/mv -> toybox_vendor
+vendor/bin/nc -> toybox_vendor
+vendor/bin/netcat -> toybox_vendor
+vendor/bin/netstat -> toybox_vendor
+vendor/bin/nice -> toybox_vendor
+vendor/bin/nl -> toybox_vendor
+vendor/bin/nohup -> toybox_vendor
+vendor/bin/nproc -> toybox_vendor
+vendor/bin/nsenter -> toybox_vendor
+vendor/bin/od -> toybox_vendor
+vendor/bin/paste -> toybox_vendor
+vendor/bin/patch -> toybox_vendor
+vendor/bin/pgrep -> toybox_vendor
+vendor/bin/pidof -> toybox_vendor
+vendor/bin/pkill -> toybox_vendor
+vendor/bin/pmap -> toybox_vendor
+vendor/bin/printenv -> toybox_vendor
+vendor/bin/printf -> toybox_vendor
+vendor/bin/ps -> toybox_vendor
+vendor/bin/pwd -> toybox_vendor
+vendor/bin/readelf -> toybox_vendor
+vendor/bin/readlink -> toybox_vendor
+vendor/bin/realpath -> toybox_vendor
+vendor/bin/renice -> toybox_vendor
+vendor/bin/restorecon -> toybox_vendor
+vendor/bin/rm -> toybox_vendor
+vendor/bin/rmdir -> toybox_vendor
+vendor/bin/rmmod -> toybox_vendor
+vendor/bin/rtcwake -> toybox_vendor
+vendor/bin/runcon -> toybox_vendor
+vendor/bin/sed -> toybox_vendor
+vendor/bin/sendevent -> toybox_vendor
+vendor/bin/seq -> toybox_vendor
+vendor/bin/setenforce -> toybox_vendor
+vendor/bin/setfattr -> toybox_vendor
+vendor/bin/setprop -> toolbox
+vendor/bin/setsid -> toybox_vendor
+vendor/bin/sha1sum -> toybox_vendor
+vendor/bin/sha224sum -> toybox_vendor
+vendor/bin/sha256sum -> toybox_vendor
+vendor/bin/sha384sum -> toybox_vendor
+vendor/bin/sha512sum -> toybox_vendor
+vendor/bin/sleep -> toybox_vendor
+vendor/bin/sort -> toybox_vendor
+vendor/bin/split -> toybox_vendor
+vendor/bin/start -> toolbox
+vendor/bin/stat -> toybox_vendor
+vendor/bin/stop -> toolbox
+vendor/bin/strings -> toybox_vendor
+vendor/bin/stty -> toybox_vendor
+vendor/bin/swapoff -> toybox_vendor
+vendor/bin/swapon -> toybox_vendor
+vendor/bin/sync -> toybox_vendor
+vendor/bin/sysctl -> toybox_vendor
+vendor/bin/tac -> toybox_vendor
+vendor/bin/tail -> toybox_vendor
+vendor/bin/tar -> toybox_vendor
+vendor/bin/taskset -> toybox_vendor
+vendor/bin/tee -> toybox_vendor
+vendor/bin/test -> toybox_vendor
+vendor/bin/time -> toybox_vendor
+vendor/bin/timeout -> toybox_vendor
+vendor/bin/top -> toybox_vendor
+vendor/bin/touch -> toybox_vendor
+vendor/bin/tr -> toybox_vendor
+vendor/bin/true -> toybox_vendor
+vendor/bin/truncate -> toybox_vendor
+vendor/bin/tty -> toybox_vendor
+vendor/bin/uclampset -> toybox_vendor
+vendor/bin/ulimit -> toybox_vendor
+vendor/bin/umount -> toybox_vendor
+vendor/bin/uname -> toybox_vendor
+vendor/bin/uniq -> toybox_vendor
+vendor/bin/unix2dos -> toybox_vendor
+vendor/bin/unlink -> toybox_vendor
+vendor/bin/unshare -> toybox_vendor
+vendor/bin/uptime -> toybox_vendor
+vendor/bin/usleep -> toybox_vendor
+vendor/bin/uudecode -> toybox_vendor
+vendor/bin/uuencode -> toybox_vendor
+vendor/bin/uuidgen -> toybox_vendor
+vendor/bin/vi -> toybox_vendor
+vendor/bin/vmstat -> toybox_vendor
+vendor/bin/watch -> toybox_vendor
+vendor/bin/wc -> toybox_vendor
+vendor/bin/which -> toybox_vendor
+vendor/bin/whoami -> toybox_vendor
+vendor/bin/xargs -> toybox_vendor
+vendor/bin/xxd -> toybox_vendor
+vendor/bin/yes -> toybox_vendor
+vendor/bin/zcat -> toybox_vendor
+vendor/etc/boringssl_self_test.no_zygote.rc -> boringssl_self_test.zygote64_32.rc
+vendor/etc/boringssl_self_test.zygote32.rc -> boringssl_self_test.zygote64_32.rc
+vendor/etc/encode_config_data.bin -> /odm/etc/encode_config_data.bin
+vendor/etc/mdota -> /mnt/vendor/mdota   [broken]
+vendor/lib/arm.graphics-V5-ndk.so -> mt6899/arm.graphics-V5-ndk.so
+vendor/lib/arm.mali.platform-V2-ndk.so -> mt6899/arm.mali.platform-V2-ndk.so
+vendor/lib/brzafront_mipi_raw_IdxMgr.so -> mt6899/brzafront_mipi_raw_IdxMgr.so
+vendor/lib/brzamain_mipi_raw_IdxMgr.so -> mt6899/brzamain_mipi_raw_IdxMgr.so
+vendor/lib/brzauwide_mipi_raw_IdxMgr.so -> mt6899/brzauwide_mipi_raw_IdxMgr.so
+vendor/lib/brzbfront2_mipi_raw_IdxMgr.so -> mt6899/brzbfront2_mipi_raw_IdxMgr.so
+vendor/lib/brzbfront_mipi_raw_IdxMgr.so -> mt6899/brzbfront_mipi_raw_IdxMgr.so
+vendor/lib/brzbmain_mipi_raw_IdxMgr.so -> mt6899/brzbmain_mipi_raw_IdxMgr.so
+vendor/lib/brzbuwide_mipi_raw_IdxMgr.so -> mt6899/brzbuwide_mipi_raw_IdxMgr.so
+vendor/lib/egl/libGLES_mali.so -> mt6899/libGLES_mali.so
+vendor/lib/hw/android.hardware.graphics.allocator-V2-mediatek.so -> mt6899/android.hardware.graphics.allocator-V2-mediatek.so
+vendor/lib/hw/mapper.mediatek.so -> mt6899/mapper.mediatek.so
+vendor/lib/hw/vendor.mediatek.hardware.camera.atms@1.0-impl.so -> mt6899/vendor.mediatek.hardware.camera.atms@1.0-impl.so
+vendor/lib/hw/vendor.mediatek.hardware.camera.bgservice@1.1-impl.so -> mt6899/vendor.mediatek.hardware.camera.bgservice@1.1-impl.so
+vendor/lib/hw/vendor.mediatek.hardware.pq_aidl-impl.so -> mt6899/vendor.mediatek.hardware.pq_aidl-impl.so
+vendor/lib/hw/vulkan.mali.so -> mt6899/vulkan.mali.so
+vendor/lib/imx214_mipi_raw_IdxMgr.so -> mt6899/imx214_mipi_raw_IdxMgr.so
+vendor/lib/imx334_mipi_raw_IdxMgr.so -> mt6899/imx334_mipi_raw_IdxMgr.so
+vendor/lib/imx481_mipi_raw_IdxMgr.so -> mt6899/imx481_mipi_raw_IdxMgr.so
+vendor/lib/imx499_mipi_raw_IdxMgr.so -> mt6899/imx499_mipi_raw_IdxMgr.so
+vendor/lib/imx586_mipi_raw_IdxMgr.so -> mt6899/imx586_mipi_raw_IdxMgr.so
+vendor/lib/imx598_mipi_raw_IdxMgr.so -> mt6899/imx598_mipi_raw_IdxMgr.so
+vendor/lib/imx709o_mipi_raw_IdxMgr.so -> mt6899/imx709o_mipi_raw_IdxMgr.so
+vendor/lib/imx758_mipi_raw_IdxMgr.so -> mt6899/imx758_mipi_raw_IdxMgr.so
+vendor/lib/imx766_mipi_raw_IdxMgr.so -> mt6899/imx766_mipi_raw_IdxMgr.so
+vendor/lib/imx766dual_mipi_raw_IdxMgr.so -> mt6899/imx766dual_mipi_raw_IdxMgr.so
+vendor/lib/imx766o_mipi_raw_IdxMgr.so -> mt6899/imx766o_mipi_raw_IdxMgr.so
+vendor/lib/imx989_mipi_raw_IdxMgr.so -> mt6899/imx989_mipi_raw_IdxMgr.so
+vendor/lib/knightmfront_mipi_raw_IdxMgr.so -> mt6899/knightmfront_mipi_raw_IdxMgr.so
+vendor/lib/knightmmain_mipi_raw_IdxMgr.so -> mt6899/knightmmain_mipi_raw_IdxMgr.so
+vendor/lib/knightmmono_mipi_raw_IdxMgr.so -> mt6899/knightmmono_mipi_raw_IdxMgr.so
+vendor/lib/lib3a.ae.so -> mt6899/lib3a.ae.so
+vendor/lib/lib3a.af.assist.models1d.so -> mt6899/lib3a.af.assist.models1d.so
+vendor/lib/lib3a.af.assist.models2d.so -> mt6899/lib3a.af.assist.models2d.so
+vendor/lib/lib3a.af.core.so -> mt6899/lib3a.af.core.so
+vendor/lib/lib3a.awb.core.so -> mt6899/lib3a.awb.core.so
+vendor/lib/lib3a.flash.so -> mt6899/lib3a.flash.so
+vendor/lib/lib3a.log.so -> mt6899/lib3a.log.so
+vendor/lib/lib3a.stat.so -> mt6899/lib3a.stat.so
+vendor/lib/libDBAccessor_ISP.so -> mt6899/libDBAccessor_ISP.so
+vendor/lib/libMtkMediaController_SAL.so -> mt6899/libMtkMediaController_SAL.so
+vendor/lib/libaal_cust_func.so -> mt6899/libaal_cust_func.so
+vendor/lib/libaalservice.so -> mt6899/libaalservice.so
+vendor/lib/libaiselector.so -> mt6899/libaiselector.so
+vendor/lib/libapiwrapper.so -> mt6899/libapiwrapper.so
+vendor/lib/libarm_egl_properties_sysprop.so -> mt6899/libarm_egl_properties_sysprop.so
+vendor/lib/libarm_gralloc_properties_sysprop.so -> mt6899/libarm_gralloc_properties_sysprop.so
+vendor/lib/libarm_mali_config_sysprops.so -> mt6899/libarm_mali_config_sysprops.so
+vendor/lib/libcam.hal3a.log.so -> mt6899/libcam.hal3a.log.so
+vendor/lib/libcam.halisp.utils.so -> mt6899/libcam.halisp.utils.so
+vendor/lib/libcam.halsensor.hwintegration_v4l2.so -> mt6899/libcam.halsensor.hwintegration_v4l2.so
+vendor/lib/libcam.halsensor.so -> mt6899/libcam.halsensor.so
+vendor/lib/libcamalgo.platform2.so -> mt6899/libcamalgo.platform2.so
+vendor/lib/libcameracustom.camera.3a.so -> mt6899/libcameracustom.camera.3a.so
+vendor/lib/libcameracustom.camera.isp.so -> mt6899/libcameracustom.camera.isp.so
+vendor/lib/libcameracustom.camera_calibration.core.so -> mt6899/libcameracustom.camera_calibration.core.so
+vendor/lib/libcameracustom.cfg_setting.core.so -> mt6899/libcameracustom.cfg_setting.core.so
+vendor/lib/libcameracustom.imgsensor.core.so -> mt6899/libcameracustom.imgsensor.core.so
+vendor/lib/libcameracustom.lens.so -> mt6899/libcameracustom.lens.so
+vendor/lib/libcameracustom.so -> mt6899/libcameracustom.so
+vendor/lib/libccd.so -> mt6899/libccd.so
+vendor/lib/libdpframework.so -> mt6899/libdpframework.so
+vendor/lib/libdre.so -> mt6899/libdre.so
+vendor/lib/libgpudataproducer.so -> mt6899/libgpudataproducer.so
+vendor/lib/libhdr10plusvideo.so -> mt6899/libhdr10plusvideo.so
+vendor/lib/libhdrvideo.so -> mt6899/libhdrvideo.so
+vendor/lib/libimgsys_daemon.so -> mt6899/libimgsys_daemon.so
+vendor/lib/libimgsys_dip.so -> mt6899/libimgsys_dip.so
+vendor/lib/libimgsys_drvutils.so -> mt6899/libimgsys_drvutils.so
+vendor/lib/libimgsys_gce.so -> mt6899/libimgsys_gce.so
+vendor/lib/libimgsys_ibc_custom.so -> mt6899/libimgsys_ibc_custom.so
+vendor/lib/libimgsys_ibc_utils.so -> mt6899/libimgsys_ibc_utils.so
+vendor/lib/libimgsys_me.so -> mt6899/libimgsys_me.so
+vendor/lib/libimgsys_omc.so -> mt6899/libimgsys_omc.so
+vendor/lib/libimgsys_pqdip.so -> mt6899/libimgsys_pqdip.so
+vendor/lib/libimgsys_system.so -> mt6899/libimgsys_system.so
+vendor/lib/libimgsys_taskhandler.so -> mt6899/libimgsys_taskhandler.so
+vendor/lib/libimgsys_tdrhal.so -> mt6899/libimgsys_tdrhal.so
+vendor/lib/libimgsys_tile.so -> mt6899/libimgsys_tile.so
+vendor/lib/libimgsys_traw.so -> mt6899/libimgsys_traw.so
+vendor/lib/libimgsys_wpe.so -> mt6899/libimgsys_wpe.so
+vendor/lib/libmml.so -> mt6899/libmml.so
+vendor/lib/libmmlpqImpl.so -> mt6899/libmmlpqImpl.so
+vendor/lib/libmtkcam.atmseventmgr.so -> mt6899/libmtkcam.atmseventmgr.so
+vendor/lib/libmtkcam.debugwrapper.so -> mt6899/libmtkcam.debugwrapper.so
+vendor/lib/libmtkcam.eventcallback.so -> mt6899/libmtkcam.eventcallback.so
+vendor/lib/libmtkcam.ndd.limit.so -> mt6899/libmtkcam.ndd.limit.so
+vendor/lib/libmtkcam_custom.metadata.so -> mt6899/libmtkcam_custom.metadata.so
+vendor/lib/libmtkcam_metadata.so -> mt6899/libmtkcam_metadata.so
+vendor/lib/libmtkcam_modulehelper.so -> mt6899/libmtkcam_modulehelper.so
+vendor/lib/libmtkcam_stdutils.so -> mt6899/libmtkcam_stdutils.so
+vendor/lib/libmtkcam_sysutils.so -> mt6899/libmtkcam_sysutils.so
+vendor/lib/libmtkcam_tuning_utils.so -> mt6899/libmtkcam_tuning_utils.so
+vendor/lib/libmtkcam_ulog.so -> mt6899/libmtkcam_ulog.so
+vendor/lib/libneuralnetworks_sl_driver_mtk_prebuilt.so -> mt6899/libneuralnetworks_sl_driver_mtk_prebuilt.so
+vendor/lib/libneuron_adapter_mgvi.so -> mt6899/libneuron_adapter_mgvi.so
+vendor/lib/libpq_cust_base.so -> mt6899/libpq_cust_base.so
+vendor/lib/libpq_sec.so -> mt6899/libpq_sec.so
+vendor/lib/libpqconfig.so -> mt6899/libpqconfig.so
+vendor/lib/libpqparamparser.so -> mt6899/libpqparamparser.so
+vendor/lib/libsbd.so -> mt6899/libsbd.so
+vendor/lib/libscltm.so -> mt6899/libscltm.so
+vendor/lib/modules -> /vendor_dlkm/lib/modules
+vendor/lib/mtk000_mipi_raw_IdxMgr.so -> mt6899/mtk000_mipi_raw_IdxMgr.so
+vendor/lib/mtk000_mipi_raw_tuning.so -> mt6899/mtk000_mipi_raw_tuning.so
+vendor/lib/ov48b_mipi_raw_IdxMgr.so -> mt6899/ov48b_mipi_raw_IdxMgr.so
+vendor/lib/ov64b_mipi_raw_IdxMgr.so -> mt6899/ov64b_mipi_raw_IdxMgr.so
+vendor/lib/s5k3m5sx_mipi_raw_IdxMgr.so -> mt6899/s5k3m5sx_mipi_raw_IdxMgr.so
+vendor/lib/s5k3p9sp_mipi_raw_IdxMgr.so -> mt6899/s5k3p9sp_mipi_raw_IdxMgr.so
+vendor/lib/whoopassc1front_mipi_raw_IdxMgr.so -> mt6899/whoopassc1front_mipi_raw_IdxMgr.so
+vendor/lib/whoopassc1main2_mipi_raw_IdxMgr.so -> mt6899/whoopassc1main2_mipi_raw_IdxMgr.so
+vendor/lib/whoopassc1main_mipi_raw_IdxMgr.so -> mt6899/whoopassc1main_mipi_raw_IdxMgr.so
+vendor/lib/whoopassc1tele_mipi_raw_IdxMgr.so -> mt6899/whoopassc1tele_mipi_raw_IdxMgr.so
+vendor/lib/whoopassc1wide_mipi_raw_IdxMgr.so -> mt6899/whoopassc1wide_mipi_raw_IdxMgr.so
+vendor/lib/whoopassc2front_mipi_raw_IdxMgr.so -> mt6899/whoopassc2front_mipi_raw_IdxMgr.so
+vendor/lib/whoopassc2main2_mipi_raw_IdxMgr.so -> mt6899/whoopassc2main2_mipi_raw_IdxMgr.so
+vendor/lib/whoopassc2main_mipi_raw_IdxMgr.so -> mt6899/whoopassc2main_mipi_raw_IdxMgr.so
+vendor/lib/whoopassc2tele_mipi_raw_IdxMgr.so -> mt6899/whoopassc2tele_mipi_raw_IdxMgr.so
+vendor/lib/whoopassc2wide_mipi_raw_IdxMgr.so -> mt6899/whoopassc2wide_mipi_raw_IdxMgr.so
+vendor/lib/whoopasss1front_mipi_raw_IdxMgr.so -> mt6899/whoopasss1front_mipi_raw_IdxMgr.so
+vendor/lib/whoopasss1main2_mipi_raw_IdxMgr.so -> mt6899/whoopasss1main2_mipi_raw_IdxMgr.so
+vendor/lib/whoopasss1main_mipi_raw_IdxMgr.so -> mt6899/whoopasss1main_mipi_raw_IdxMgr.so
+vendor/lib/whoopasss1tele_mipi_raw_IdxMgr.so -> mt6899/whoopasss1tele_mipi_raw_IdxMgr.so
+vendor/lib/whoopasss1wide_mipi_raw_IdxMgr.so -> mt6899/whoopasss1wide_mipi_raw_IdxMgr.so
+vendor/lib/whoopasss2front_mipi_raw_IdxMgr.so -> mt6899/whoopasss2front_mipi_raw_IdxMgr.so
+vendor/lib/whoopasss2main2_mipi_raw_IdxMgr.so -> mt6899/whoopasss2main2_mipi_raw_IdxMgr.so
+vendor/lib/whoopasss2main_mipi_raw_IdxMgr.so -> mt6899/whoopasss2main_mipi_raw_IdxMgr.so
+vendor/lib/whoopasss2tele_mipi_raw_IdxMgr.so -> mt6899/whoopasss2tele_mipi_raw_IdxMgr.so
+vendor/lib/whoopasss2wide_mipi_raw_IdxMgr.so -> mt6899/whoopasss2wide_mipi_raw_IdxMgr.so
+vendor/lib/zhuquec1front_mipi_raw_IdxMgr.so -> mt6899/zhuquec1front_mipi_raw_IdxMgr.so
+vendor/lib/zhuquec1main_mipi_raw_IdxMgr.so -> mt6899/zhuquec1main_mipi_raw_IdxMgr.so
+vendor/lib/zhuquec1tele_mipi_raw_IdxMgr.so -> mt6899/zhuquec1tele_mipi_raw_IdxMgr.so
+vendor/lib/zhuquec1wide_mipi_raw_IdxMgr.so -> mt6899/zhuquec1wide_mipi_raw_IdxMgr.so
+vendor/lib/zhuques1front_mipi_raw_IdxMgr.so -> mt6899/zhuques1front_mipi_raw_IdxMgr.so
+vendor/lib/zhuques1main_mipi_raw_IdxMgr.so -> mt6899/zhuques1main_mipi_raw_IdxMgr.so
+vendor/lib/zhuques1tele_mipi_raw_IdxMgr.so -> mt6899/zhuques1tele_mipi_raw_IdxMgr.so
+vendor/lib/zhuques1wide_mipi_raw_IdxMgr.so -> mt6899/zhuques1wide_mipi_raw_IdxMgr.so
+vendor/lib64/arm.graphics-V5-ndk.so -> mt6899/arm.graphics-V5-ndk.so
+vendor/lib64/arm.mali.platform-V2-ndk.so -> mt6899/arm.mali.platform-V2-ndk.so
+vendor/lib64/brzafront_mipi_raw_IdxMgr.so -> mt6899/brzafront_mipi_raw_IdxMgr.so
+vendor/lib64/brzamain_mipi_raw_IdxMgr.so -> mt6899/brzamain_mipi_raw_IdxMgr.so
+vendor/lib64/brzauwide_mipi_raw_IdxMgr.so -> mt6899/brzauwide_mipi_raw_IdxMgr.so
+vendor/lib64/brzbfront2_mipi_raw_IdxMgr.so -> mt6899/brzbfront2_mipi_raw_IdxMgr.so
+vendor/lib64/brzbfront_mipi_raw_IdxMgr.so -> mt6899/brzbfront_mipi_raw_IdxMgr.so
+vendor/lib64/brzbmain_mipi_raw_IdxMgr.so -> mt6899/brzbmain_mipi_raw_IdxMgr.so
+vendor/lib64/brzbuwide_mipi_raw_IdxMgr.so -> mt6899/brzbuwide_mipi_raw_IdxMgr.so
+vendor/lib64/egl/libGLES_mali.so -> mt6899/libGLES_mali.so
+vendor/lib64/hw/android.hardware.camera.provider@2.6-impl-mediatek.so -> mt6899/android.hardware.camera.provider@2.6-impl-mediatek.so
+vendor/lib64/hw/android.hardware.graphics.allocator-V2-mediatek.so -> mt6899/android.hardware.graphics.allocator-V2-mediatek.so
+vendor/lib64/hw/audio.primary.mt6899.so -> audio.primary.mediatek.so
+vendor/lib64/hw/audio.r_submix.mt6899.so -> audio.r_submix.mediatek.so
+vendor/lib64/hw/mapper.mediatek.so -> mt6899/mapper.mediatek.so
+vendor/lib64/hw/sensors.mt6899.so -> sensors.mediatek.V2.0.so
+vendor/lib64/hw/vendor.mediatek.hardware.camera.atms@1.0-impl.so -> mt6899/vendor.mediatek.hardware.camera.atms@1.0-impl.so
+vendor/lib64/hw/vendor.mediatek.hardware.camera.bgservice@1.1-impl.so -> mt6899/vendor.mediatek.hardware.camera.bgservice@1.1-impl.so
+vendor/lib64/hw/vendor.mediatek.hardware.camera.isphal@1.1-impl.so -> mt6899/vendor.mediatek.hardware.camera.isphal@1.1-impl.so
+vendor/lib64/hw/vendor.mediatek.hardware.pq_aidl-impl.so -> mt6899/vendor.mediatek.hardware.pq_aidl-impl.so
+vendor/lib64/hw/vulkan.mali.so -> mt6899/vulkan.mali.so
+vendor/lib64/imx214_mipi_raw_IdxMgr.so -> mt6899/imx214_mipi_raw_IdxMgr.so
+vendor/lib64/imx334_mipi_raw_IdxMgr.so -> mt6899/imx334_mipi_raw_IdxMgr.so
+vendor/lib64/imx481_mipi_raw_IdxMgr.so -> mt6899/imx481_mipi_raw_IdxMgr.so
+vendor/lib64/imx499_mipi_raw_IdxMgr.so -> mt6899/imx499_mipi_raw_IdxMgr.so
+vendor/lib64/imx586_mipi_raw_IdxMgr.so -> mt6899/imx586_mipi_raw_IdxMgr.so
+vendor/lib64/imx598_mipi_raw_IdxMgr.so -> mt6899/imx598_mipi_raw_IdxMgr.so
+vendor/lib64/imx709o_mipi_raw_IdxMgr.so -> mt6899/imx709o_mipi_raw_IdxMgr.so
+vendor/lib64/imx758_mipi_raw_IdxMgr.so -> mt6899/imx758_mipi_raw_IdxMgr.so
+vendor/lib64/imx766_mipi_raw_IdxMgr.so -> mt6899/imx766_mipi_raw_IdxMgr.so
+vendor/lib64/imx766dual_mipi_raw_IdxMgr.so -> mt6899/imx766dual_mipi_raw_IdxMgr.so
+vendor/lib64/imx766o_mipi_raw_IdxMgr.so -> mt6899/imx766o_mipi_raw_IdxMgr.so
+vendor/lib64/imx989_mipi_raw_IdxMgr.so -> mt6899/imx989_mipi_raw_IdxMgr.so
+vendor/lib64/knightmfront_mipi_raw_IdxMgr.so -> mt6899/knightmfront_mipi_raw_IdxMgr.so
+vendor/lib64/knightmmain_mipi_raw_IdxMgr.so -> mt6899/knightmmain_mipi_raw_IdxMgr.so
+vendor/lib64/knightmmono_mipi_raw_IdxMgr.so -> mt6899/knightmmono_mipi_raw_IdxMgr.so
+vendor/lib64/lib3a.ae.so -> mt6899/lib3a.ae.so
+vendor/lib64/lib3a.af.assist.models1d.so -> mt6899/lib3a.af.assist.models1d.so
+vendor/lib64/lib3a.af.assist.models2d.so -> mt6899/lib3a.af.assist.models2d.so
+vendor/lib64/lib3a.af.assist.utils.so -> mt6899/lib3a.af.assist.utils.so
+vendor/lib64/lib3a.af.core.so -> mt6899/lib3a.af.core.so
+vendor/lib64/lib3a.af.so -> mt6899/lib3a.af.so
+vendor/lib64/lib3a.aishutter.so -> mt6899/lib3a.aishutter.so
+vendor/lib64/lib3a.awb.core.so -> mt6899/lib3a.awb.core.so
+vendor/lib64/lib3a.awbsync.so -> mt6899/lib3a.awbsync.so
+vendor/lib64/lib3a.cculog.so -> mt6899/lib3a.cculog.so
+vendor/lib64/lib3a.custom.ae.flow.so -> mt6899/lib3a.custom.ae.flow.so
+vendor/lib64/lib3a.custom.ae.so -> mt6899/lib3a.custom.ae.so
+vendor/lib64/lib3a.custom.af.flow.so -> mt6899/lib3a.custom.af.flow.so
+vendor/lib64/lib3a.custom.afassist.flow.so -> mt6899/lib3a.custom.afassist.flow.so
+vendor/lib64/lib3a.custom.awb.flow.so -> mt6899/lib3a.custom.awb.flow.so
+vendor/lib64/lib3a.custom.flicker.flow.so -> mt6899/lib3a.custom.flicker.flow.so
+vendor/lib64/lib3a.custom.stt.flow.so -> mt6899/lib3a.custom.stt.flow.so
+vendor/lib64/lib3a.flash.so -> mt6899/lib3a.flash.so
+vendor/lib64/lib3a.flicker.so -> mt6899/lib3a.flicker.so
+vendor/lib64/lib3a.log.so -> mt6899/lib3a.log.so
+vendor/lib64/lib3a.sensors.color.so -> mt6899/lib3a.sensors.color.so
+vendor/lib64/lib3a.sensors.flicker.so -> mt6899/lib3a.sensors.flicker.so
+vendor/lib64/lib3a.stat.so -> mt6899/lib3a.stat.so
+vendor/lib64/libAIODcore.so -> mt6899/libAIODcore.so
+vendor/lib64/libAIOTcore.so -> mt6899/libAIOTcore.so
+vendor/lib64/libAITrackingAFMgr.so -> mt6899/libAITrackingAFMgr.so
+vendor/lib64/libDBAccessor_ISP.so -> mt6899/libDBAccessor_ISP.so
+vendor/lib64/libDR.so -> mt6899/libDR.so
+vendor/lib64/libMtkMediaController.so -> mt6899/libMtkMediaController.so
+vendor/lib64/libMtkMediaController_SAL.so -> mt6899/libMtkMediaController_SAL.so
+vendor/lib64/libSonyIMX519PdafWrapper.so -> mt6899/libSonyIMX519PdafWrapper.so
+vendor/lib64/lib_bsscore.so -> mt6899/lib_bsscore.so
+vendor/lib64/libaaa_feature.so -> mt6899/libaaa_feature.so
+vendor/lib64/libaaa_ltm.so -> mt6899/libaaa_ltm.so
+vendor/lib64/libaaa_ltmx.so -> mt6899/libaaa_ltmx.so
+vendor/lib64/libaaa_tnc.so -> mt6899/libaaa_tnc.so
+vendor/lib64/libaaa_toneutil.so -> mt6899/libaaa_toneutil.so
+vendor/lib64/libaal_cust_func.so -> mt6899/libaal_cust_func.so
+vendor/lib64/libaalservice.so -> mt6899/libaalservice.so
+vendor/lib64/libacdk.so -> mt6899/libacdk.so
+vendor/lib64/libaiawb_moon.so -> mt6899/libaiawb_moon.so
+vendor/lib64/libaiawb_moon_model.so -> mt6899/libaiawb_moon_model.so
+vendor/lib64/libaibc_tuning.so -> mt6899/libaibc_tuning.so
+vendor/lib64/libaibc_tuning_p2.so -> mt6899/libaibc_tuning_p2.so
+vendor/lib64/libaibc_tuning_p3.so -> mt6899/libaibc_tuning_p3.so
+vendor/lib64/libaibc_tuning_p4.so -> mt6899/libaibc_tuning_p4.so
+vendor/lib64/libaicapturecore.so -> mt6899/libaicapturecore.so
+vendor/lib64/libaidepth_tuning.so -> mt6899/libaidepth_tuning.so
+vendor/lib64/libaiseg_cache.so -> mt6899/libaiseg_cache.so
+vendor/lib64/libaiseg_model.so -> mt6899/libaiseg_model.so
+vendor/lib64/libaiseg_p1ggm.so -> mt6899/libaiseg_p1ggm.so
+vendor/lib64/libaiseg_sun.so -> mt6899/libaiseg_sun.so
+vendor/lib64/libaiselector.so -> mt6899/libaiselector.so
+vendor/lib64/libalgo.aosp.log.so -> mt6899/libalgo.aosp.log.so
+vendor/lib64/libapiwrapper.so -> mt6899/libapiwrapper.so
+vendor/lib64/libapudcutils.so -> mt6899/libapudcutils.so
+vendor/lib64/libarm_egl_properties_sysprop.so -> mt6899/libarm_egl_properties_sysprop.so
+vendor/lib64/libarm_gralloc_properties_sysprop.so -> mt6899/libarm_gralloc_properties_sysprop.so
+vendor/lib64/libarm_mali_config_sysprops.so -> mt6899/libarm_mali_config_sysprops.so
+vendor/lib64/libcam.3a_isp.utils.so -> mt6899/libcam.3a_isp.utils.so
+vendor/lib64/libcam.afmgr.so -> mt6899/libcam.afmgr.so
+vendor/lib64/libcam.chdr.so -> mt6899/libcam.chdr.so
+vendor/lib64/libcam.feature_utils.so -> mt6899/libcam.feature_utils.so
+vendor/lib64/libcam.fw_me_tcy.so -> mt6899/libcam.fw_me_tcy.so
+vendor/lib64/libcam.hal3a.3aProvider.so -> mt6899/libcam.hal3a.3aProvider.so
+vendor/lib64/libcam.hal3a.aeflow.osdcp.so -> mt6899/libcam.hal3a.aeflow.osdcp.so
+vendor/lib64/libcam.hal3a.afassitmgr.so -> mt6899/libcam.hal3a.afassitmgr.so
+vendor/lib64/libcam.hal3a.cctsvr.v4l2.so -> mt6899/libcam.hal3a.cctsvr.v4l2.so
+vendor/lib64/libcam.hal3a.ctrl.so -> mt6899/libcam.hal3a.ctrl.so
+vendor/lib64/libcam.hal3a.custom.so -> mt6899/libcam.hal3a.custom.so
+vendor/lib64/libcam.hal3a.guard.so -> mt6899/libcam.hal3a.guard.so
+vendor/lib64/libcam.hal3a.ircutdrv.so -> mt6899/libcam.hal3a.ircutdrv.so
+vendor/lib64/libcam.hal3a.lensdrv.so -> mt6899/libcam.hal3a.lensdrv.so
+vendor/lib64/libcam.hal3a.log.so -> mt6899/libcam.hal3a.log.so
+vendor/lib64/libcam.hal3a.lscMgrApi.so -> mt6899/libcam.hal3a.lscMgrApi.so
+vendor/lib64/libcam.hal3a.oisdrv.so -> mt6899/libcam.hal3a.oisdrv.so
+vendor/lib64/libcam.hal3a.ozoomdrv.so -> mt6899/libcam.hal3a.ozoomdrv.so
+vendor/lib64/libcam.hal3a.pdstatmgr.so -> mt6899/libcam.hal3a.pdstatmgr.so
+vendor/lib64/libcam.hal3a.policy.so -> mt6899/libcam.hal3a.policy.so
+vendor/lib64/libcam.hal3a.sensor.osdcp.so -> mt6899/libcam.hal3a.sensor.osdcp.so
+vendor/lib64/libcam.hal3a.so -> mt6899/libcam.hal3a.so
+vendor/lib64/libcam.hal3a.tofdrv.so -> mt6899/libcam.hal3a.tofdrv.so
+vendor/lib64/libcam.hal3a.utils.so -> mt6899/libcam.hal3a.utils.so
+vendor/lib64/libcam.hal3a.v3.ae.v4l2.so -> mt6899/libcam.hal3a.v3.ae.v4l2.so
+vendor/lib64/libcam.hal3a.v3.ai3a_v4l2.so -> mt6899/libcam.hal3a.v3.ai3a_v4l2.so
+vendor/lib64/libcam.hal3a.v3.awb_v4l2.so -> mt6899/libcam.hal3a.v3.awb_v4l2.so
+vendor/lib64/libcam.hal3a.v3.dng.so -> mt6899/libcam.hal3a.v3.dng.so
+vendor/lib64/libcam.hal3a.v3.flash.v4l2.so -> mt6899/libcam.hal3a.v3.flash.v4l2.so
+vendor/lib64/libcam.hal3a.v3.flicker.v4l2.so -> mt6899/libcam.hal3a.v3.flicker.v4l2.so
+vendor/lib64/libcam.hal3a.v3.ir.v4l2.so -> mt6899/libcam.hal3a.v3.ir.v4l2.so
+vendor/lib64/libcam.hal3a.v3.lsctbl.v4l2.so -> mt6899/libcam.hal3a.v3.lsctbl.v4l2.so
+vendor/lib64/libcam.hal3a.v3.nvram.v4l2.so -> mt6899/libcam.hal3a.v3.nvram.v4l2.so
+vendor/lib64/libcam.hal3a.v3.sensor.v4l2.so -> mt6899/libcam.hal3a.v3.sensor.v4l2.so
+vendor/lib64/libcam.hal3a.v3.strobe.so -> mt6899/libcam.hal3a.v3.strobe.so
+vendor/lib64/libcam.hal3a.v3.stt_v4l2.so -> mt6899/libcam.hal3a.v3.stt_v4l2.so
+vendor/lib64/libcam.hal3a.v3.tone.mgr.v4l2.so -> mt6899/libcam.hal3a.v3.tone.mgr.v4l2.so
+vendor/lib64/libcam.halisp.SwTopCtrlMgr.so -> mt6899/libcam.halisp.SwTopCtrlMgr.so
+vendor/lib64/libcam.halisp.TopCtrlMgr.so -> mt6899/libcam.halisp.TopCtrlMgr.so
+vendor/lib64/libcam.halisp.TuningDataProvider.so -> mt6899/libcam.halisp.TuningDataProvider.so
+vendor/lib64/libcam.halisp.TuningDataProviderFactory.so -> mt6899/libcam.halisp.TuningDataProviderFactory.so
+vendor/lib64/libcam.halisp.imp.v4l2.so -> mt6899/libcam.halisp.imp.v4l2.so
+vendor/lib64/libcam.halisp.plugin.so -> mt6899/libcam.halisp.plugin.so
+vendor/lib64/libcam.halisp.utils.so -> mt6899/libcam.halisp.utils.so
+vendor/lib64/libcam.halisp.v4l2.so -> mt6899/libcam.halisp.v4l2.so
+vendor/lib64/libcam.halsensor.hwintegration_v4l2.so -> mt6899/libcam.halsensor.hwintegration_v4l2.so
+vendor/lib64/libcam.halsensor.so -> mt6899/libcam.halsensor.so
+vendor/lib64/libcam.imgsensor_blacklist_table.so -> mt6899/libcam.imgsensor_blacklist_table.so
+vendor/lib64/libcam.imgsensor_scenario_table.so -> mt6899/libcam.imgsensor_scenario_table.so
+vendor/lib64/libcam.insensorzoom_evaluator.so -> mt6899/libcam.insensorzoom_evaluator.so
+vendor/lib64/libcam.insensorzoom_helper.so -> mt6899/libcam.insensorzoom_helper.so
+vendor/lib64/libcam.isptuning.v4l2.so -> mt6899/libcam.isptuning.v4l2.so
+vendor/lib64/libcam.peripheralcontroller.so -> mt6899/libcam.peripheralcontroller.so
+vendor/lib64/libcam.sensor_mode_helper.so -> mt6899/libcam.sensor_mode_helper.so
+vendor/lib64/libcam.sensor_mode_helper_custom.so -> mt6899/libcam.sensor_mode_helper_custom.so
+vendor/lib64/libcam.tuningcachemgr.so -> mt6899/libcam.tuningcachemgr.so
+vendor/lib64/libcam.utils.sensorprovider.so -> mt6899/libcam.utils.sensorprovider.so
+vendor/lib64/libcam.vhdr.so -> mt6899/libcam.vhdr.so
+vendor/lib64/libcamalgo.BSSwrapper.so -> mt6899/libcamalgo.BSSwrapper.so
+vendor/lib64/libcamalgo.InlineCompGyro.so -> mt6899/libcamalgo.InlineCompGyro.so
+vendor/lib64/libcamalgo.Mfbllwrapper.so -> mt6899/libcamalgo.Mfbllwrapper.so
+vendor/lib64/libcamalgo.aibc.so -> mt6899/libcamalgo.aibc.so
+vendor/lib64/libcamalgo.aibcwrapper.so -> mt6899/libcamalgo.aibcwrapper.so
+vendor/lib64/libcamalgo.aics.so -> mt6899/libcamalgo.aics.so
+vendor/lib64/libcamalgo.aifr.so -> mt6899/libcamalgo.aifr.so
+vendor/lib64/libcamalgo.ainr.so -> mt6899/libcamalgo.ainr.so
+vendor/lib64/libcamalgo.ais2.bss.so -> mt6899/libcamalgo.ais2.bss.so
+vendor/lib64/libcamalgo.ais2.mfnr.so -> mt6899/libcamalgo.ais2.mfnr.so
+vendor/lib64/libcamalgo.ais2.mstm.so -> mt6899/libcamalgo.ais2.mstm.so
+vendor/lib64/libcamalgo.ais2.so -> mt6899/libcamalgo.ais2.so
+vendor/lib64/libcamalgo.bss.so -> mt6899/libcamalgo.bss.so
+vendor/lib64/libcamalgo.c3d.so -> mt6899/libcamalgo.c3d.so
+vendor/lib64/libcamalgo.cac.so -> mt6899/libcamalgo.cac.so
+vendor/lib64/libcamalgo.eis.so -> mt6899/libcamalgo.eis.so
+vendor/lib64/libcamalgo.fdft.so -> mt6899/libcamalgo.fdft.so
+vendor/lib64/libcamalgo.fsc.so -> mt6899/libcamalgo.fsc.so
+vendor/lib64/libcamalgo.gyro.so -> mt6899/libcamalgo.gyro.so
+vendor/lib64/libcamalgo.lmv.so -> mt6899/libcamalgo.lmv.so
+vendor/lib64/libcamalgo.lsc.so -> mt6899/libcamalgo.lsc.so
+vendor/lib64/libcamalgo.mcnr.so -> mt6899/libcamalgo.mcnr.so
+vendor/lib64/libcamalgo.mfnr.so -> mt6899/libcamalgo.mfnr.so
+vendor/lib64/libcamalgo.n3d.so -> mt6899/libcamalgo.n3d.so
+vendor/lib64/libcamalgo.platform2.so -> mt6899/libcamalgo.platform2.so
+vendor/lib64/libcamalgo.rmg.so -> mt6899/libcamalgo.rmg.so
+vendor/lib64/libcamalgo.rotate.so -> mt6899/libcamalgo.rotate.so
+vendor/lib64/libcamalgo.tsfs.so -> mt6899/libcamalgo.tsfs.so
+vendor/lib64/libcamalgo.vaics.so -> mt6899/libcamalgo.vaics.so
+vendor/lib64/libcamalgo.vaidepth.so -> mt6899/libcamalgo.vaidepth.so
+vendor/lib64/libcamalgo.vsf.so -> mt6899/libcamalgo.vsf.so
+vendor/lib64/libcamera.custom.af_assist_buf_mgr.so -> mt6899/libcamera.custom.af_assist_buf_mgr.so
+vendor/lib64/libcamera.custom.af_assist_buf_mgr_open.so -> mt6899/libcamera.custom.af_assist_buf_mgr_open.so
+vendor/lib64/libcamera.custom.af_assist_mgr.so -> mt6899/libcamera.custom.af_assist_mgr.so
+vendor/lib64/libcamera.custom.af_assist_pdp.so -> mt6899/libcamera.custom.af_assist_pdp.so
+vendor/lib64/libcamera.customawb.so -> mt6899/libcamera.customawb.so
+vendor/lib64/libcamera.customfd.so -> mt6899/libcamera.customfd.so
+vendor/lib64/libcamera.customflk.so -> mt6899/libcamera.customflk.so
+vendor/lib64/libcameracustom.camera.3a.so -> mt6899/libcameracustom.camera.3a.so
+vendor/lib64/libcameracustom.camera.isp.so -> mt6899/libcameracustom.camera.isp.so
+vendor/lib64/libcameracustom.camera.sensors.so -> mt6899/libcameracustom.camera.sensors.so
+vendor/lib64/libcameracustom.camera_calibration.core.so -> mt6899/libcameracustom.camera_calibration.core.so
+vendor/lib64/libcameracustom.camera_exif.so -> mt6899/libcameracustom.camera_exif.so
+vendor/lib64/libcameracustom.cfg_setting.core.so -> mt6899/libcameracustom.cfg_setting.core.so
+vendor/lib64/libcameracustom.eis.so -> mt6899/libcameracustom.eis.so
+vendor/lib64/libcameracustom.flashlight.so -> mt6899/libcameracustom.flashlight.so
+vendor/lib64/libcameracustom.imgsensor.core.so -> mt6899/libcameracustom.imgsensor.core.so
+vendor/lib64/libcameracustom.lens.so -> mt6899/libcameracustom.lens.so
+vendor/lib64/libcameracustom.plugin.so -> mt6899/libcameracustom.plugin.so
+vendor/lib64/libcameracustom.so -> mt6899/libcameracustom.so
+vendor/lib64/libcameracustom_camera_db_ext.so -> mt6899/libcameracustom_camera_db_ext.so
+vendor/lib64/libccd.so -> mt6899/libccd.so
+vendor/lib64/libdpframework.so -> mt6899/libdpframework.so
+vendor/lib64/libdre.so -> mt6899/libdre.so
+vendor/lib64/libeffecthal.base.so -> mt6899/libeffecthal.base.so
+vendor/lib64/libfacerelight.so -> mt6899/libfacerelight.so
+vendor/lib64/libfeature.aiseg.linux.so -> mt6899/libfeature.aiseg.linux.so
+vendor/lib64/libfeature.aiseg.so -> mt6899/libfeature.aiseg.so
+vendor/lib64/libfeature.face.so -> mt6899/libfeature.face.so
+vendor/lib64/libfeature.fefm.hal.so -> mt6899/libfeature.fefm.hal.so
+vendor/lib64/libfeature.fwmvp.so -> mt6899/libfeature.fwmvp.so
+vendor/lib64/libfeature.hdr10.so -> mt6899/libfeature.hdr10.so
+vendor/lib64/libfeature.mcnr.so -> mt6899/libfeature.mcnr.so
+vendor/lib64/libfeature.stereo.platform.so -> mt6899/libfeature.stereo.platform.so
+vendor/lib64/libfeature.stereo.provider.so -> mt6899/libfeature.stereo.provider.so
+vendor/lib64/libfeature.vsdof.3a_info_provider.so -> mt6899/libfeature.vsdof.3a_info_provider.so
+vendor/lib64/libfeature.vsdof.fd_info_provider.so -> mt6899/libfeature.vsdof.fd_info_provider.so
+vendor/lib64/libfeature.vsdof.hal.so -> mt6899/libfeature.vsdof.hal.so
+vendor/lib64/libfeature.vsdof.nvram_provider.so -> mt6899/libfeature.vsdof.nvram_provider.so
+vendor/lib64/libfeature.vsdof.ot_info_provider.so -> mt6899/libfeature.vsdof.ot_info_provider.so
+vendor/lib64/libfeature_eis.so -> mt6899/libfeature_eis.so
+vendor/lib64/libfeature_fsc.so -> mt6899/libfeature_fsc.so
+vendor/lib64/libfeature_vrp.so -> mt6899/libfeature_vrp.so
+vendor/lib64/libfeatureiodrv_mem.so -> mt6899/libfeatureiodrv_mem.so
+vendor/lib64/libfeaturepolicy_dbhandler.so -> mt6899/libfeaturepolicy_dbhandler.so
+vendor/lib64/libgpudataproducer.so -> mt6899/libgpudataproducer.so
+vendor/lib64/libhdr10plusvideo.so -> mt6899/libhdr10plusvideo.so
+vendor/lib64/libhdrvideo.so -> mt6899/libhdrvideo.so
+vendor/lib64/libimgstream_custom.so -> mt6899/libimgstream_custom.so
+vendor/lib64/libimgstream_drv.so -> mt6899/libimgstream_drv.so
+vendor/lib64/libimgstream_drv_linux.so -> mt6899/libimgstream_drv_linux.so
+vendor/lib64/libimgstream_guard_linux.so -> mt6899/libimgstream_guard_linux.so
+vendor/lib64/libimgstream_sensor_linux.so -> mt6899/libimgstream_sensor_linux.so
+vendor/lib64/libimgstream_sys.so -> mt6899/libimgstream_sys.so
+vendor/lib64/libimgstream_sys_linux.so -> mt6899/libimgstream_sys_linux.so
+vendor/lib64/libimgstream_v4l2_linux.so -> mt6899/libimgstream_v4l2_linux.so
+vendor/lib64/libimgsys_daemon.so -> mt6899/libimgsys_daemon.so
+vendor/lib64/libimgsys_dip.so -> mt6899/libimgsys_dip.so
+vendor/lib64/libimgsys_drvutils.so -> mt6899/libimgsys_drvutils.so
+vendor/lib64/libimgsys_gce.so -> mt6899/libimgsys_gce.so
+vendor/lib64/libimgsys_ibc_custom.so -> mt6899/libimgsys_ibc_custom.so
+vendor/lib64/libimgsys_ibc_utils.so -> mt6899/libimgsys_ibc_utils.so
+vendor/lib64/libimgsys_main.so -> mt6899/libimgsys_main.so
+vendor/lib64/libimgsys_me.so -> mt6899/libimgsys_me.so
+vendor/lib64/libimgsys_omc.so -> mt6899/libimgsys_omc.so
+vendor/lib64/libimgsys_pqdip.so -> mt6899/libimgsys_pqdip.so
+vendor/lib64/libimgsys_system.so -> mt6899/libimgsys_system.so
+vendor/lib64/libimgsys_taskhandler.so -> mt6899/libimgsys_taskhandler.so
+vendor/lib64/libimgsys_tdrhal.so -> mt6899/libimgsys_tdrhal.so
+vendor/lib64/libimgsys_tile.so -> mt6899/libimgsys_tile.so
+vendor/lib64/libimgsys_traw.so -> mt6899/libimgsys_traw.so
+vendor/lib64/libimgsys_wpe.so -> mt6899/libimgsys_wpe.so
+vendor/lib64/libispfeature_mtkcam.v4l2.so -> mt6899/libispfeature_mtkcam.v4l2.so
+vendor/lib64/libispinterpreter_mtkcam.so -> mt6899/libispinterpreter_mtkcam.so
+vendor/lib64/liblpnr.so -> mt6899/liblpnr.so
+vendor/lib64/libmdla_ut.so -> mt6899/libmdla_ut.so
+vendor/lib64/libmfllcore.so -> mt6899/libmfllcore.so
+vendor/lib64/libmgr3a.adapt.so -> mt6899/libmgr3a.adapt.so
+vendor/lib64/libmmagent.so -> mt6899/libmmagent.so
+vendor/lib64/libmml.so -> mt6899/libmml.so
+vendor/lib64/libmmlpqImpl.so -> mt6899/libmmlpqImpl.so
+vendor/lib64/libmnl.so -> mt6899/libmnl.so
+vendor/lib64/libmtk_mali_utils.so -> mt6899/libmtk_mali_utils.so
+vendor/lib64/libmtkcam.atmseventmgr.so -> mt6899/libmtkcam.atmseventmgr.so
+vendor/lib64/libmtkcam.debugwrapper.so -> mt6899/libmtkcam.debugwrapper.so
+vendor/lib64/libmtkcam.eventcallback.so -> mt6899/libmtkcam.eventcallback.so
+vendor/lib64/libmtkcam.featurepipe.capture.linux.so -> mt6899/libmtkcam.featurepipe.capture.linux.so
+vendor/lib64/libmtkcam.featurepipe.capture.so -> mt6899/libmtkcam.featurepipe.capture.so
+vendor/lib64/libmtkcam.featurepipe.core.so -> mt6899/libmtkcam.featurepipe.core.so
+vendor/lib64/libmtkcam.featurepipe.depthmap.so -> mt6899/libmtkcam.featurepipe.depthmap.so
+vendor/lib64/libmtkcam.featurepipe.p2g.so -> mt6899/libmtkcam.featurepipe.p2g.so
+vendor/lib64/libmtkcam.featurepipe.streaming.so -> mt6899/libmtkcam.featurepipe.streaming.so
+vendor/lib64/libmtkcam.featurepipe.vsdof.wrapper.so -> mt6899/libmtkcam.featurepipe.vsdof.wrapper.so
+vendor/lib64/libmtkcam.logicalcaminfoprovider.so -> mt6899/libmtkcam.logicalcaminfoprovider.so
+vendor/lib64/libmtkcam.logicalmodule.so -> mt6899/libmtkcam.logicalmodule.so
+vendor/lib64/libmtkcam.maescheduler.so -> mt6899/libmtkcam.maescheduler.so
+vendor/lib64/libmtkcam.ndd.limit.so -> mt6899/libmtkcam.ndd.limit.so
+vendor/lib64/libmtkcam_aicolor.linux.so -> mt6899/libmtkcam_aicolor.linux.so
+vendor/lib64/libmtkcam_aicolor.so -> mt6899/libmtkcam_aicolor.so
+vendor/lib64/libmtkcam_android_zslprocessor.so -> mt6899/libmtkcam_android_zslprocessor.so
+vendor/lib64/libmtkcam_aov.so -> mt6899/libmtkcam_aov.so
+vendor/lib64/libmtkcam_aov_cust.so -> mt6899/libmtkcam_aov_cust.so
+vendor/lib64/libmtkcam_aov_plat.so -> mt6899/libmtkcam_aov_plat.so
+vendor/lib64/libmtkcam_aov_sys.so -> mt6899/libmtkcam_aov_sys.so
+vendor/lib64/libmtkcam_buffer_flush.so -> mt6899/libmtkcam_buffer_flush.so
+vendor/lib64/libmtkcam_c2ps_settings_provider.so -> mt6899/libmtkcam_c2ps_settings_provider.so
+vendor/lib64/libmtkcam_c2psperfctrl.so -> mt6899/libmtkcam_c2psperfctrl.so
+vendor/lib64/libmtkcam_calibration_provider.so -> mt6899/libmtkcam_calibration_provider.so
+vendor/lib64/libmtkcam_camcontroller.so -> mt6899/libmtkcam_camcontroller.so
+vendor/lib64/libmtkcam_camcoordinator.so -> mt6899/libmtkcam_camcoordinator.so
+vendor/lib64/libmtkcam_camctrl.so -> mt6899/libmtkcam_camctrl.so
+vendor/lib64/libmtkcam_camsys_sensor_utils.so -> mt6899/libmtkcam_camsys_sensor_utils.so
+vendor/lib64/libmtkcam_coredev.so -> mt6899/libmtkcam_coredev.so
+vendor/lib64/libmtkcam_coreenginelight.so -> mt6899/libmtkcam_coreenginelight.so
+vendor/lib64/libmtkcam_custom.calibration_convertor.so -> mt6899/libmtkcam_custom.calibration_convertor.so
+vendor/lib64/libmtkcam_custom.metadata.so -> mt6899/libmtkcam_custom.metadata.so
+vendor/lib64/libmtkcam_custom.policy.so -> mt6899/libmtkcam_custom.policy.so
+vendor/lib64/libmtkcam_custom.postproc.so -> mt6899/libmtkcam_custom.postproc.so
+vendor/lib64/libmtkcam_custom_sampleselector.so -> mt6899/libmtkcam_custom_sampleselector.so
+vendor/lib64/libmtkcam_custom_zsdhdrselector.so -> mt6899/libmtkcam_custom_zsdhdrselector.so
+vendor/lib64/libmtkcam_debugutils.so -> mt6899/libmtkcam_debugutils.so
+vendor/lib64/libmtkcam_detectnode.so -> mt6899/libmtkcam_detectnode.so
+vendor/lib64/libmtkcam_devicemgr.so -> mt6899/libmtkcam_devicemgr.so
+vendor/lib64/libmtkcam_diputils.so -> mt6899/libmtkcam_diputils.so
+vendor/lib64/libmtkcam_dma_map.so -> mt6899/libmtkcam_dma_map.so
+vendor/lib64/libmtkcam_dpe_isp8.so -> mt6899/libmtkcam_dpe_isp8.so
+vendor/lib64/libmtkcam_exif.so -> mt6899/libmtkcam_exif.so
+vendor/lib64/libmtkcam_externalisploader.so -> mt6899/libmtkcam_externalisploader.so
+vendor/lib64/libmtkcam_faceResultHandler.so -> mt6899/libmtkcam_faceResultHandler.so
+vendor/lib64/libmtkcam_fdWarpConvert.so -> mt6899/libmtkcam_fdWarpConvert.so
+vendor/lib64/libmtkcam_feature_utils.so -> mt6899/libmtkcam_feature_utils.so
+vendor/lib64/libmtkcam_gainmappool.so -> mt6899/libmtkcam_gainmappool.so
+vendor/lib64/libmtkcam_grallocutils.so -> mt6899/libmtkcam_grallocutils.so
+vendor/lib64/libmtkcam_hal3a_provider.so -> mt6899/libmtkcam_hal3a_provider.so
+vendor/lib64/libmtkcam_hal_aidl_common.so -> mt6899/libmtkcam_hal_aidl_common.so
+vendor/lib64/libmtkcam_hal_aidl_device.so -> mt6899/libmtkcam_hal_aidl_device.so
+vendor/lib64/libmtkcam_hal_aidl_provider.so -> mt6899/libmtkcam_hal_aidl_provider.so
+vendor/lib64/libmtkcam_hal_aidl_utils.so -> mt6899/libmtkcam_hal_aidl_utils.so
+vendor/lib64/libmtkcam_hal_android_app_cbadaptor.so -> mt6899/libmtkcam_hal_android_app_cbadaptor.so
+vendor/lib64/libmtkcam_hal_android_common.so -> mt6899/libmtkcam_hal_android_common.so
+vendor/lib64/libmtkcam_hal_android_device.so -> mt6899/libmtkcam_hal_android_device.so
+vendor/lib64/libmtkcam_hal_android_provider.so -> mt6899/libmtkcam_hal_android_provider.so
+vendor/lib64/libmtkcam_hal_android_utils.so -> mt6899/libmtkcam_hal_android_utils.so
+vendor/lib64/libmtkcam_hal_aov.so -> mt6899/libmtkcam_hal_aov.so
+vendor/lib64/libmtkcam_hal_core_app.so -> mt6899/libmtkcam_hal_core_app.so
+vendor/lib64/libmtkcam_hal_core_app_cbadaptor.so -> mt6899/libmtkcam_hal_core_app_cbadaptor.so
+vendor/lib64/libmtkcam_hal_core_device.so -> mt6899/libmtkcam_hal_core_device.so
+vendor/lib64/libmtkcam_hal_core_devicesessionpolicy.so -> mt6899/libmtkcam_hal_core_devicesessionpolicy.so
+vendor/lib64/libmtkcam_hal_core_featurepolicy.so -> mt6899/libmtkcam_hal_core_featurepolicy.so
+vendor/lib64/libmtkcam_hal_core_provider.so -> mt6899/libmtkcam_hal_core_provider.so
+vendor/lib64/libmtkcam_hal_core_utils.so -> mt6899/libmtkcam_hal_core_utils.so
+vendor/lib64/libmtkcam_hal_custom.so -> mt6899/libmtkcam_hal_custom.so
+vendor/lib64/libmtkcam_hal_custom_provider.so -> mt6899/libmtkcam_hal_custom_provider.so
+vendor/lib64/libmtkcam_hal_custom_state.so -> mt6899/libmtkcam_hal_custom_state.so
+vendor/lib64/libmtkcam_hal_custom_utils.so -> mt6899/libmtkcam_hal_custom_utils.so
+vendor/lib64/libmtkcam_hal_hidl_common.so -> mt6899/libmtkcam_hal_hidl_common.so
+vendor/lib64/libmtkcam_hal_hidl_device.so -> mt6899/libmtkcam_hal_hidl_device.so
+vendor/lib64/libmtkcam_hal_hidl_provider.so -> mt6899/libmtkcam_hal_hidl_provider.so
+vendor/lib64/libmtkcam_hal_hidl_utils.so -> mt6899/libmtkcam_hal_hidl_utils.so
+vendor/lib64/libmtkcam_halisp_custom.so -> mt6899/libmtkcam_halisp_custom.so
+vendor/lib64/libmtkcam_hwnode.jpegnode.so -> mt6899/libmtkcam_hwnode.jpegnode.so
+vendor/lib64/libmtkcam_hwnode.p2.so -> mt6899/libmtkcam_hwnode.p2.so
+vendor/lib64/libmtkcam_hwnode.so -> mt6899/libmtkcam_hwnode.so
+vendor/lib64/libmtkcam_hwutils.so -> mt6899/libmtkcam_hwutils.so
+vendor/lib64/libmtkcam_hwutils_android.so -> mt6899/libmtkcam_hwutils_android.so
+vendor/lib64/libmtkcam_hwutils_poweronoffcontroller.so -> mt6899/libmtkcam_hwutils_poweronoffcontroller.so
+vendor/lib64/libmtkcam_imgbuf_v2.so -> mt6899/libmtkcam_imgbuf_v2.so
+vendor/lib64/libmtkcam_imgsys_power_model.so -> mt6899/libmtkcam_imgsys_power_model.so
+vendor/lib64/libmtkcam_jsonconvertor.so -> mt6899/libmtkcam_jsonconvertor.so
+vendor/lib64/libmtkcam_jsondata.so -> mt6899/libmtkcam_jsondata.so
+vendor/lib64/libmtkcam_mae.so -> mt6899/libmtkcam_mae.so
+vendor/lib64/libmtkcam_mapping_mgr.so -> mt6899/libmtkcam_mapping_mgr.so
+vendor/lib64/libmtkcam_memorypool.so -> mt6899/libmtkcam_memorypool.so
+vendor/lib64/libmtkcam_metaconv.so -> mt6899/libmtkcam_metaconv.so
+vendor/lib64/libmtkcam_metadata.so -> mt6899/libmtkcam_metadata.so
+vendor/lib64/libmtkcam_metastore.so -> mt6899/libmtkcam_metastore.so
+vendor/lib64/libmtkcam_modulefactory_custom.so -> mt6899/libmtkcam_modulefactory_custom.so
+vendor/lib64/libmtkcam_modulefactory_utils.so -> mt6899/libmtkcam_modulefactory_utils.so
+vendor/lib64/libmtkcam_modulehelper.so -> mt6899/libmtkcam_modulehelper.so
+vendor/lib64/libmtkcam_p1node.so -> mt6899/libmtkcam_p1node.so
+vendor/lib64/libmtkcam_packutils.so -> mt6899/libmtkcam_packutils.so
+vendor/lib64/libmtkcam_perfctrl.so -> mt6899/libmtkcam_perfctrl.so
+vendor/lib64/libmtkcam_pip.so -> mt6899/libmtkcam_pip.so
+vendor/lib64/libmtkcam_pipeline.so -> mt6899/libmtkcam_pipeline.so
+vendor/lib64/libmtkcam_pipeline_fbm.so -> mt6899/libmtkcam_pipeline_fbm.so
+vendor/lib64/libmtkcam_pipelinemodel_capture.so -> mt6899/libmtkcam_pipelinemodel_capture.so
+vendor/lib64/libmtkcam_pipelinemodel_session.so -> mt6899/libmtkcam_pipelinemodel_session.so
+vendor/lib64/libmtkcam_pipelinemodel_utils.so -> mt6899/libmtkcam_pipelinemodel_utils.so
+vendor/lib64/libmtkcam_pipelinepolicy-security.so -> mt6899/libmtkcam_pipelinepolicy-security.so
+vendor/lib64/libmtkcam_pipelinepolicy-smvr.so -> mt6899/libmtkcam_pipelinepolicy-smvr.so
+vendor/lib64/libmtkcam_pipelinepolicy.so -> mt6899/libmtkcam_pipelinepolicy.so
+vendor/lib64/libmtkcam_pipelinepolicy_factory.so -> mt6899/libmtkcam_pipelinepolicy_factory.so
+vendor/lib64/libmtkcam_pipemgr.so -> mt6899/libmtkcam_pipemgr.so
+vendor/lib64/libmtkcam_postprocprovider.so -> mt6899/libmtkcam_postprocprovider.so
+vendor/lib64/libmtkcam_preprocnode.so -> mt6899/libmtkcam_preprocnode.so
+vendor/lib64/libmtkcam_prerelease.so -> mt6899/libmtkcam_prerelease.so
+vendor/lib64/libmtkcam_request_requlator.so -> mt6899/libmtkcam_request_requlator.so
+vendor/lib64/libmtkcam_resourcedecision.so -> mt6899/libmtkcam_resourcedecision.so
+vendor/lib64/libmtkcam_resourcedecision_custom.so -> mt6899/libmtkcam_resourcedecision_custom.so
+vendor/lib64/libmtkcam_salmgr.so -> mt6899/libmtkcam_salmgr.so
+vendor/lib64/libmtkcam_sensorcontrol.so -> mt6899/libmtkcam_sensorcontrol.so
+vendor/lib64/libmtkcam_simager.so -> mt6899/libmtkcam_simager.so
+vendor/lib64/libmtkcam_smvr.so -> mt6899/libmtkcam_smvr.so
+vendor/lib64/libmtkcam_stdutils.so -> mt6899/libmtkcam_stdutils.so
+vendor/lib64/libmtkcam_streamutils.so -> mt6899/libmtkcam_streamutils.so
+vendor/lib64/libmtkcam_synchelper.so -> mt6899/libmtkcam_synchelper.so
+vendor/lib64/libmtkcam_sysutils.so -> mt6899/libmtkcam_sysutils.so
+vendor/lib64/libmtkcam_taskmgr.so -> mt6899/libmtkcam_taskmgr.so
+vendor/lib64/libmtkcam_thirdparty.core.so -> mt6899/libmtkcam_thirdparty.core.so
+vendor/lib64/libmtkcam_thirdparty.customer.so -> mt6899/libmtkcam_thirdparty.customer.so
+vendor/lib64/libmtkcam_thirdparty.customzone.so -> mt6899/libmtkcam_thirdparty.customzone.so
+vendor/lib64/libmtkcam_thirdparty.mtk.so -> mt6899/libmtkcam_thirdparty.mtk.so
+vendor/lib64/libmtkcam_thirdparty.so -> mt6899/libmtkcam_thirdparty.so
+vendor/lib64/libmtkcam_tuning_utils.so -> mt6899/libmtkcam_tuning_utils.so
+vendor/lib64/libmtkcam_ulog.so -> mt6899/libmtkcam_ulog.so
+vendor/lib64/libmtkcam_zsl_customselector.so -> mt6899/libmtkcam_zsl_customselector.so
+vendor/lib64/libmtkltm.so -> mt6899/libmtkltm.so
+vendor/lib64/libn3d_tuning.so -> mt6899/libn3d_tuning.so
+vendor/lib64/libneuralnetworks_sl_driver_mtk_prebuilt.so -> mt6899/libneuralnetworks_sl_driver_mtk_prebuilt.so
+vendor/lib64/libneuron_adapter_mgvi.so -> mt6899/libneuron_adapter_mgvi.so
+vendor/lib64/libneuron_runtime.8.so -> mt6899/libneuron_runtime.8.so
+vendor/lib64/libneuron_runtime.so -> mt6899/libneuron_runtime.so
+vendor/lib64/libneuron_wrapper.so -> mt6899/libneuron_wrapper.so
+vendor/lib64/libpda_usdriver.so -> mt6899/libpda_usdriver.so
+vendor/lib64/libpq_cust_base.so -> mt6899/libpq_cust_base.so
+vendor/lib64/libpq_sec.so -> mt6899/libpq_sec.so
+vendor/lib64/libpqconfig.so -> mt6899/libpqconfig.so
+vendor/lib64/libpqparamparser.so -> mt6899/libpqparamparser.so
+vendor/lib64/libsbd.so -> mt6899/libsbd.so
+vendor/lib64/libscltm.so -> mt6899/libscltm.so
+vendor/lib64/mtk000_mipi_raw_IdxMgr.so -> mt6899/mtk000_mipi_raw_IdxMgr.so
+vendor/lib64/mtk000_mipi_raw_tuning.so -> mt6899/mtk000_mipi_raw_tuning.so
+vendor/lib64/ov48b_mipi_raw_IdxMgr.so -> mt6899/ov48b_mipi_raw_IdxMgr.so
+vendor/lib64/ov64b_mipi_raw_IdxMgr.so -> mt6899/ov64b_mipi_raw_IdxMgr.so
+vendor/lib64/s5k3m5sx_mipi_raw_IdxMgr.so -> mt6899/s5k3m5sx_mipi_raw_IdxMgr.so
+vendor/lib64/s5k3p9sp_mipi_raw_IdxMgr.so -> mt6899/s5k3p9sp_mipi_raw_IdxMgr.so
+vendor/lib64/whoopassc1front_mipi_raw_IdxMgr.so -> mt6899/whoopassc1front_mipi_raw_IdxMgr.so
+vendor/lib64/whoopassc1main2_mipi_raw_IdxMgr.so -> mt6899/whoopassc1main2_mipi_raw_IdxMgr.so
+vendor/lib64/whoopassc1main_mipi_raw_IdxMgr.so -> mt6899/whoopassc1main_mipi_raw_IdxMgr.so
+vendor/lib64/whoopassc1tele_mipi_raw_IdxMgr.so -> mt6899/whoopassc1tele_mipi_raw_IdxMgr.so
+vendor/lib64/whoopassc1wide_mipi_raw_IdxMgr.so -> mt6899/whoopassc1wide_mipi_raw_IdxMgr.so
+vendor/lib64/whoopassc2front_mipi_raw_IdxMgr.so -> mt6899/whoopassc2front_mipi_raw_IdxMgr.so
+vendor/lib64/whoopassc2main2_mipi_raw_IdxMgr.so -> mt6899/whoopassc2main2_mipi_raw_IdxMgr.so
+vendor/lib64/whoopassc2main_mipi_raw_IdxMgr.so -> mt6899/whoopassc2main_mipi_raw_IdxMgr.so
+vendor/lib64/whoopassc2tele_mipi_raw_IdxMgr.so -> mt6899/whoopassc2tele_mipi_raw_IdxMgr.so
+vendor/lib64/whoopassc2wide_mipi_raw_IdxMgr.so -> mt6899/whoopassc2wide_mipi_raw_IdxMgr.so
+vendor/lib64/whoopasss1front_mipi_raw_IdxMgr.so -> mt6899/whoopasss1front_mipi_raw_IdxMgr.so
+vendor/lib64/whoopasss1main2_mipi_raw_IdxMgr.so -> mt6899/whoopasss1main2_mipi_raw_IdxMgr.so
+vendor/lib64/whoopasss1main_mipi_raw_IdxMgr.so -> mt6899/whoopasss1main_mipi_raw_IdxMgr.so
+vendor/lib64/whoopasss1tele_mipi_raw_IdxMgr.so -> mt6899/whoopasss1tele_mipi_raw_IdxMgr.so
+vendor/lib64/whoopasss1wide_mipi_raw_IdxMgr.so -> mt6899/whoopasss1wide_mipi_raw_IdxMgr.so
+vendor/lib64/whoopasss2front_mipi_raw_IdxMgr.so -> mt6899/whoopasss2front_mipi_raw_IdxMgr.so
+vendor/lib64/whoopasss2main2_mipi_raw_IdxMgr.so -> mt6899/whoopasss2main2_mipi_raw_IdxMgr.so
+vendor/lib64/whoopasss2main_mipi_raw_IdxMgr.so -> mt6899/whoopasss2main_mipi_raw_IdxMgr.so
+vendor/lib64/whoopasss2tele_mipi_raw_IdxMgr.so -> mt6899/whoopasss2tele_mipi_raw_IdxMgr.so
+vendor/lib64/whoopasss2wide_mipi_raw_IdxMgr.so -> mt6899/whoopasss2wide_mipi_raw_IdxMgr.so
+vendor/lib64/zhuquec1front_mipi_raw_IdxMgr.so -> mt6899/zhuquec1front_mipi_raw_IdxMgr.so
+vendor/lib64/zhuquec1main_mipi_raw_IdxMgr.so -> mt6899/zhuquec1main_mipi_raw_IdxMgr.so
+vendor/lib64/zhuquec1tele_mipi_raw_IdxMgr.so -> mt6899/zhuquec1tele_mipi_raw_IdxMgr.so
+vendor/lib64/zhuquec1wide_mipi_raw_IdxMgr.so -> mt6899/zhuquec1wide_mipi_raw_IdxMgr.so
+vendor/lib64/zhuques1front_mipi_raw_IdxMgr.so -> mt6899/zhuques1front_mipi_raw_IdxMgr.so
+vendor/lib64/zhuques1main_mipi_raw_IdxMgr.so -> mt6899/zhuques1main_mipi_raw_IdxMgr.so
+vendor/lib64/zhuques1tele_mipi_raw_IdxMgr.so -> mt6899/zhuques1tele_mipi_raw_IdxMgr.so
+vendor/lib64/zhuques1wide_mipi_raw_IdxMgr.so -> mt6899/zhuques1wide_mipi_raw_IdxMgr.so
+vendor/odm -> /odm

@@ -1,0 +1,18 @@
+# Build output
+out/
+*.img
+*.zip
+
+# Local scratch
+*.bak
+*.orig
+*.rej
+.repo/
+.ccache/
+local_manifest.xml
+
+# Editors / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store

@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: Apache-2.0
+# vendor 侧全部 blob 的标签；可执行的统一进 hal_ossi_default_exec（permissive）
+/vendor/bin(/.*)?           u:object_r:hal_ossi_default_exec:s0
+/vendor/lib(64)?(/.*)?      u:object_r:vendor_file:s0
+/vendor/etc(/.*)?           u:object_r:vendor_configs_file:s0
+/vendor/firmware(/.*)?      u:object_r:vendor_firmware_file:s0
+/odm/bin(/.*)?              u:object_r:hal_ossi_default_exec:s0
+/odm/lib(64)?(/.*)?         u:object_r:vendor_file:s0
+/odm/etc(/.*)?              u:object_r:vendor_configs_file:s0

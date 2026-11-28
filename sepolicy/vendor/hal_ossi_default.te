@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: Apache-2.0
+# bring-up 阶段：全放行（permissive），开机后看 dmesg/audit 一条条补
+permissive hal_ossi_default;
+
+allow hal_ossi_default vendor_file:file { read open getattr map execute };
+allow hal_ossi_default vendor_file:dir search;
+allow hal_ossi_default vendor_file:lnk_file read;
+allow hal_ossi_default hal_ossi_default_hwservice:hwservice_manager { add find };
+allow hal_ossi_default hal_ossi_default_service:service_manager { add find };

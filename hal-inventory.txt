@@ -1,0 +1,319 @@
+# VINTF HAL 清单 (PLM110 / ColorOS15 / mt6899)
+
+## vendor
+
+[manifest.xml]
+  android.hardware.radio.config v3
+  android.hardware.radio.data v3
+  android.hardware.radio.ims v2
+  android.hardware.radio.messaging v3
+  android.hardware.radio.modem v3
+  android.hardware.radio.network v3
+  android.hardware.radio.sap 
+  android.hardware.radio.sim v3
+  android.hardware.radio.voice v3
+  android.hardware.secure_element 
+  android.hardware.soundtrigger3 v2
+  vendor.mediatek.hardware.aee 
+  vendor.mediatek.hardware.apmonitor 
+  vendor.mediatek.hardware.atci 
+  vendor.mediatek.hardware.audio 
+  vendor.mediatek.hardware.camera.atms 
+  vendor.mediatek.hardware.camera.bgservice 
+  vendor.mediatek.hardware.composer_ext 
+  vendor.mediatek.hardware.dmc 
+  vendor.mediatek.hardware.log 
+  vendor.mediatek.hardware.mdmonitor 
+  vendor.mediatek.hardware.mmagent 
+  vendor.mediatek.hardware.mms 
+  vendor.mediatek.hardware.mtkradioex.data v3
+  vendor.mediatek.hardware.mtkradioex.dch v2
+  vendor.mediatek.hardware.mtkradioex.ims v2
+  vendor.mediatek.hardware.mtkradioex.messaging 
+  vendor.mediatek.hardware.mtkradioex.modem v3
+  vendor.mediatek.hardware.mtkradioex.network 
+  vendor.mediatek.hardware.mtkradioex.rcs v2
+  vendor.mediatek.hardware.mtkradioex.sim v2
+  vendor.mediatek.hardware.mtkradioex.voice 
+  vendor.mediatek.hardware.nvram 
+  vendor.mediatek.hardware.nwk_opt_new 
+  vendor.mediatek.hardware.pq_aidl v7
+  vendor.mediatek.hardware.videotelephony 
+
+[CommandService.xml]
+  vendor.mediatek.hardware.netdagent 
+
+[android.hardware.audio.effect.service-aidl.xml]
+  android.hardware.audio.effect v2
+
+[android.hardware.audio.service-aidl.xml]
+  android.hardware.audio.core v2
+
+[android.hardware.bluetooth-service-mediatek.xml]
+  android.hardware.bluetooth 
+
+[android.hardware.boot-service.mtk.xml]
+  android.hardware.boot 
+
+[android.hardware.drm-service.clearkey.xml]
+  android.hardware.drm 
+
+[android.hardware.gatekeeper-service.trustonic.xml]
+  android.hardware.gatekeeper 
+
+[android.hardware.health-service.example.xml]
+  android.hardware.health v3
+
+[android.hardware.neuralnetworks-shim-service-mtk.xml]
+  android.hardware.neuralnetworks v4
+
+[android.hardware.security.keymint-service.trustonic.xml]
+  android.hardware.security.keymint v3
+
+[android.hardware.security.secureclock-service.trustonic.xml]
+  android.hardware.security.secureclock 
+
+[android.hardware.security.sharedsecret-service.trustonic.xml]
+  android.hardware.security.sharedsecret 
+
+[android.hardware.sensors-multihal.xml]
+  android.hardware.sensors v2
+
+[android.hardware.tetheroffload-V1-service.xml]
+  android.hardware.tetheroffload v1
+
+[android.hardware.usb-aidl-service.mediatek.xml]
+  android.hardware.usb 
+
+[android.hardware.usb.gadget-aidl-service.mediatek.xml]
+  android.hardware.usb.gadget 
+
+[android.hardware.wifi-service.xml]
+  android.hardware.wifi v2
+
+[android.hardware.wifi.hostapd.xml]
+  android.hardware.wifi.hostapd v2
+
+[android.hardware.wifi.supplicant.xml]
+  android.hardware.wifi.supplicant v3
+
+[bluetooth_audio.xml]
+  android.hardware.bluetooth.audio v4
+
+[em_hal_service.xml]
+  vendor.mediatek.hardware.engineermode v2
+
+[gnss-default.xml]
+  android.hardware.gnss v4
+
+[gnss-mtk.xml]
+  vendor.mediatek.hardware.gnss v3
+
+[lights-mtk-default.xml]
+  android.hardware.light v2
+
+[manifest_allocator.xml]
+  android.hardware.graphics.allocator v2
+
+[manifest_aovservice.xml]
+  vendor.mediatek.hardware.camera.aovservice v2
+
+[manifest_apuware_apusys_aidl.xml]
+  vendor.mediatek.hardware.apuware.apusys v5
+
+[manifest_apuware_utils_aidl.xml]
+  vendor.mediatek.hardware.apuware.utils v1
+
+[manifest_cameraprovider.xml]
+  android.hardware.camera.provider v3
+
+[manifest_hwcomposer.xml]
+  android.hardware.graphics.composer3 v3
+
+[manifest_isphal.xml]
+  vendor.mediatek.hardware.camera.isphal v1
+
+[manifest_media_c2_default.xml]
+  android.hardware.media.c2 v1
+
+[manifest_mmlpq.xml]
+  vendor.mediatek.hardware.mmlpq v3
+
+[manifest_module_binaural_record.xml]
+
+[manifest_mtkgpuserv.xml]
+  vendor.mediatek.hardware.gpuserv v2
+
+[manifest_oplus_cwb_aidl.xml]
+  vendor.oplus.hardware.cwb v2
+
+[manifest_soter_aidl.xml]
+  vendor.trustonic.hardware.soter 
+
+[manifest_uievent.xml]
+  vendor.mediatek.hardware.camera.uievent v1
+
+[mapper.mediatek.xml]
+  mapper 
+
+[memtrack-mediatek.xml]
+  android.hardware.memtrack 
+
+[mtk_lbs_service.xml]
+  vendor.mediatek.hardware.lbs 
+
+[mtkgnss-batching.xml]
+  vendor.mediatek.hardware.gnss.batching 
+
+[mtkpower_applist-mtk-default.xml]
+  vendor.mediatek.hardware.mtkpower_applist v2
+
+[power-mediatek.xml]
+  android.hardware.power v5
+  vendor.mediatek.hardware.mtkpower v2
+
+[thermal-mediatek.xml]
+  android.hardware.thermal v2
+
+[vendor.oplus.hardware.wifi.supplicant.xml]
+  vendor.oplus.hardware.wifi.supplicant v5
+
+## odm
+
+[android.hardware.ir-service.xml]
+  android.hardware.ir v1
+
+[android.hardware.power.stats-service.oplus.xml]
+  vendor.oplus.hardware.handlefactory 
+
+[android.hardware.power.stats.IPowerStats-V2.xml]
+  android.hardware.power.stats v2
+
+[binaural_record.xml]
+  vendor.oplus.hardware.binaural_record v1
+
+[device_manifest_communication_center_aidl.xml]
+  vendor.oplus.hardware.communicationcenter v2
+
+[device_manifest_subsys.xml]
+  vendor.oplus.hardware.subsys_interface.subsys v5
+
+[dvs-aidl-service.xml]
+  vendor.dolby.dvs v1
+
+[manifest-esepower-service.xml]
+  vendor.oplus.hardware.esepower v1
+
+[manifest_aonservice.xml]
+  vendor.oplus.hardware.camera.aon v1
+
+[manifest_misc_aidl.xml]
+  vendor.oplus.hardware.misc v1
+
+[manifest_module_virtual_audio.xml]
+  android.hardware.audio.core v2
+
+[manifest_nfc_thn31.xml]
+  android.hardware.nfc 
+  vendor.tms.tmsnfc_aidl v1
+
+[manifest_nfc_thn31_ese.xml]
+  android.hardware.secure_element v1
+  vendor.tms.tmsese_aidl v1
+
+[manifest_oplusSensor_aidl.xml]
+  vendor.oplus.hardware.oplusSensor v1
+
+[manifest_oplus_camera_rfi.xml]
+  vendor.oplus.hardware.camera_rfi v2
+
+[manifest_oplus_cameraaudioservice.xml]
+  vendor.oplus.hardware.camera_audio v1
+
+[manifest_oplus_cammidasservice_aidl.xml]
+  vendor.oplus.hardware.cammidasservice 
+
+[manifest_oplus_charger_aidl.xml]
+  vendor.oplus.hardware.charger v10
+
+[manifest_oplus_cryptoeng.xml]
+  vendor.oplus.hardware.cryptoeng v1.0
+  vendor.oplus.hardware.cryptoeng v1
+
+[manifest_oplus_displaypanelfeature_aidl.xml]
+  vendor.oplus.hardware.displaypanelfeature v1
+
+[manifest_oplus_eid.xml]
+  vendor.oplus.hardware.eid v1
+
+[manifest_oplus_face.xml]
+  android.hardware.biometrics.face v4
+
+[manifest_oplus_fido.xml]
+  vendor.oplus.hardware.fido.fidoca v1
+
+[manifest_oplus_fido2.xml]
+  vendor.oplus.hardware.fido.fido2ca v1
+
+[manifest_oplus_fingerprint_aidl_v3.xml]
+  android.hardware.biometrics.fingerprint v3
+
+[manifest_oplus_gameopt.xml]
+  vendor.oplus.hardware.gameopt v2
+
+[manifest_oplus_ifaa.xml]
+  vendor.oplus.hardware.biometrics.fingerprintpay v1
+
+[manifest_oplus_location_aidl.xml]
+  vendor.oplus.hardware.location v4
+
+[manifest_oplus_nfcExtns.xml]
+  vendor.oplus.hardware.nfcExtns v1
+
+[manifest_oplus_nfc_aidl.xml]
+  vendor.oplus.hardware.nfc v2
+
+[manifest_oplus_riskdetect.xml]
+  vendor.oplus.hardware.riskdetect v1
+
+[manifest_oplus_sendextcamcmd.xml]
+  vendor.oplus.hardware.sendextcamcmd v2
+
+[manifest_oplus_virtualdevice_audio_aidl.xml]
+  vendor.oplus.hardware.virtual_device.audio v1
+
+[manifest_performance_aidl.xml]
+  vendor.oplus.hardware.performance v4
+
+[manifest_powermonitor_aidl.xml]
+  vendor.oplus.hardware.power.powermonitor v1
+
+[manifest_rpmh_aidl.xml]
+  vendor.oplus.hardware.rpmh 
+
+[manifest_touch_aidl.xml]
+  vendor.oplus.hardware.touch v2
+
+[manifest_transmessage_aidl.xml]
+  vendor.oplus.hardware.transmessage v1
+
+[oplus_aidl_wifi_service_device_manifest.xml]
+  vendor.oplus.hardware.wifi v9
+
+[ormsHalService-default.xml]
+  vendor.oplus.hardware.ormsHalService v1
+
+[vendor.dolby.media.c2@1.0-service.xml]
+  android.hardware.media.c2 v1
+
+[vendor.oplus.hardware.olc2_aidl.xml]
+  vendor.oplus.hardware.olc2 v3
+
+[vendor.oplus.hardware.powermodel-service.xml]
+  vendor.oplus.hardware.powermodel v1
+
+[vendor.oplus.hardware.urcc-service.xml]
+  vendor.oplus.hardware.urcc 
+
+[vibrator-default.xml]
+  android.hardware.vibrator v2

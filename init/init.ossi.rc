@@ -1,0 +1,16 @@
+# SPDX-License-Identifier: Apache-2.0
+# OPPO K13 Turbo (ossi) — 设备级 init
+on early-init
+    write /sys/module/lowmemorykiller/parameters/minfree "18432,23040,27648,32256,55296,80640"
+
+on init
+    # 机型
+    setprop ro.product.device ossi
+    setprop ro.product.model PLM110
+    # 屏幕 / 刷新率（按实机面板改）
+    setprop ro.surface_flinger.primary_display_orientation ORIENTATION_0
+    setprop ro.surface_flinger.max_frame_buffer_acquired_buffers 3
+
+on boot
+    chown system system /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
+    chmod 0644 /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor
