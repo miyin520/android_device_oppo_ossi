@@ -1,0 +1,44 @@
+name: Bug report
+description: Something in the device tree, extractor or documentation is wrong
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before filing: check `docs/STATUS.md`. Camera, fingerprint and face unlock are known
+        to be non-functional; reports that only confirm this will be closed.
+  - type: input
+    id: rom
+    attributes:
+      label: ROM and revision
+      description: Output of `getprop ro.build.display.id` and `ro.build.version.incremental`
+      placeholder: lineage_ossi-userdebug 23.2 ...
+    validations:
+      required: true
+  - type: input
+    id: kernel
+    attributes:
+      label: Kernel
+      description: Output of `uname -a`
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Behaviour observed, and what you expected instead
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: |
+        `dmesg`, `logcat -b all`, and for policy issues the matching `avc: denied` lines.
+        Paste text, not screenshots.
+      render: shell
+  - type: textarea
+    id: changes
+    attributes:
+      label: Local changes
+      description: Any modification to the device tree, BoardConfig or policy

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Bring-up status
+    url: https://github.com/miyin520/android_device_oppo_ossi/blob/main/docs/STATUS.md
+    about: Check the component matrix before reporting that something does not work.
+  - name: Building
+    url: https://github.com/miyin520/android_device_oppo_ossi/blob/main/docs/BUILDING.md
+    about: Host requirements, sync, blob extraction and flashing.

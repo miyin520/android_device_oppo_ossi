@@ -1,0 +1,13 @@
+# Normalise line endings for text files
+* text=auto eol=lf
+
+# Explicitly binary
+*.img binary
+*.zip binary
+*.jar binary
+*.so binary
+*.ko binary
+
+# Documentation should not skew the language statistics
+docs/* linguist-documentation
+generated/* linguist-generated

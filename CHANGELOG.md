@@ -6,6 +6,13 @@ All notable changes to this device tree are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+* `generated/`: reference copies of the build fragments produced by the extractor
+  (`ossi-vendor.mk`, `Android.mk`, `proprietary-files.txt`).
+* Project files: `AUTHORS`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `.gitattributes`,
+  issue templates.
+
 ## [0.1.0] — 2026-11-28
 
 Initial public snapshot. Bring-up state, not boot-verified on hardware.
